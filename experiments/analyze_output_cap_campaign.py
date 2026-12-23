@@ -29,7 +29,7 @@ OCTOBER = {
     "completion-cap-sweep-1": ("gemini-38-flash", "qwen37-flash", "qwen38-flash", "glm-53-flash", "claude-haiku-55",
                                "gpt-6-luna"),
     "completion-cap-sweep-2": ("glm-53", "deepseek-v4-pro-0813"),
-}  # the paper's panel leaves out Gemini 3.7 Flash, so it is not shown here either
+}  # the configurations of the paper's panel
 
 
 # ------------------------------------------------------------------------ loading

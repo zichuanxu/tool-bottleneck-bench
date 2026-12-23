@@ -18,8 +18,8 @@
     },
     {
       "path": ".gitleaksignore",
-      "sha256": "23a8612484ed59dfa3dfc431d10a3e70b73f38532e088728345a90b7416335aa",
-      "size": 3200
+      "sha256": "130399df7da8576da6b6f66a96e901e4bfde4d02c6e9ee6211861aaa6fe84f3d",
+      "size": 730
     },
     {
       "path": ".python-version",
@@ -83,8 +83,8 @@
     },
     {
       "path": "docs/benchmark-card.md",
-      "sha256": "308b4546405b85691451eeef1f74d67e15b5014c715bdcc154fb1cb2719e1a43",
-      "size": 23065
+      "sha256": "d53ab421773aaec801d54f286bad98a7a85af94cffa840dbf1f315c0ad7fb61e",
+      "size": 22956
     },
     {
       "path": "docs/claim-artifact-map.md",
@@ -265,11 +265,6 @@
       "path": "experiments/eligible-analysis-panel.json",
       "sha256": "35ccbc898ee866f15844f46aa423e906c06a837c635d4cc98ae490a6900333c8",
       "size": 3447
-    },
-    {
-      "path": "experiments/final-analysis-inputs.json",
-      "sha256": "a65f33acf89ad336e0f2a3705322260a9d054d4619e6877c2549e99e70a23c34",
-      "size": 26199
     },
     {
       "path": "experiments/google-cloud-price-snapshot.json",
@@ -523,8 +518,8 @@
     },
     {
       "path": "results/README.md",
-      "sha256": "e370294b553fb5c25c8f4a8f52062b887f00a7c893e1957d85b1a9bbe0704ca4",
-      "size": 6884
+      "sha256": "a4337e21a81491e7eaee5e7b73cf7eb7212740aa8660e8f2a439696c64aceaec",
+      "size": 5883
     },
     {
       "path": "results/candidate-expansion/execution/core/deepseek-v4-pro-0813-primary-capacity.jsonl",
@@ -872,19 +867,9 @@
       "size": 266744
     },
     {
-      "path": "results/external-menu-intervention/analysis.json",
-      "sha256": "61f2d649810f7eb5641ddbb9b4b4f6e91ae27c57e4e79a8b0d7542fa9e59231d",
-      "size": 43555
-    },
-    {
       "path": "results/external-menu-intervention/execution/deepseek-v4-flash-0731.jsonl",
       "sha256": "ba5d1e8bdb94c000dd3d762ab8ef7e01df985e572a4d8c866ea09f5f7ab93806",
       "size": 106364
-    },
-    {
-      "path": "results/external-menu-intervention/execution/gemini-35-flash-lite.jsonl",
-      "sha256": "7039d4784f04d38cb3bb036d2fe812131f4eeec2d5669335951fc81c329cc4fc",
-      "size": 92470
     },
     {
       "path": "results/external-menu-intervention/execution/gemini-36-flash.jsonl",
@@ -900,21 +885,6 @@
       "path": "results/external-menu-intervention/execution/gpt-56-terra.jsonl",
       "sha256": "5d7c5b607cf222f583d89fe994b3255c2ae179771bc327f5a990aa94040dc20a",
       "size": 80129
-    },
-    {
-      "path": "results/external-menu-intervention/execution/gpt-oss-120b.jsonl",
-      "sha256": "c15ad93b341f179597532aeeebbe43f9afa925ea835334a88f412c1ff75a9b34",
-      "size": 84928
-    },
-    {
-      "path": "results/external-menu-intervention/execution/longcat-20.jsonl",
-      "sha256": "797f67c14fb64c0921619d314bdca104b316a45cfcc836eafe00faafacf50bb8",
-      "size": 83987
-    },
-    {
-      "path": "results/external-menu-intervention/execution/muse-glimmer-30b.jsonl",
-      "sha256": "6ce806e9d9c0cdaf4586bb053fb0f11734a64b1566d052547dd3324fec9a38b9",
-      "size": 96619
     },
     {
       "path": "results/external-menu-intervention/execution/qwen37-flash.jsonl",
@@ -1105,51 +1075,6 @@
       "path": "results/frontier-model-extension/sol-fast-route-recovery/plans/toolsandbox/plan.json",
       "sha256": "6a829812e0836b5f9249affab9274a73453457971720b2754010ed20c0d5ea55",
       "size": 86781
-    },
-    {
-      "path": "results/main/pipelined/gemini-3.5-flash-lite-fixed-capacity.jsonl",
-      "sha256": "440f10736646404672b46f2841f434198e77aaee38d810d9e1ef92b06f3ff73b",
-      "size": 1021685
-    },
-    {
-      "path": "results/main/pipelined/gemini-3.5-flash-lite-routed-capacity.jsonl",
-      "sha256": "5da33625dc4c8fcb882b40cc1e12685abe7acecfd830d87f7f105532b09c4e9c",
-      "size": 2903022
-    },
-    {
-      "path": "results/main/pipelined/gemini-3.5-flash-lite-routed-discovery.jsonl",
-      "sha256": "e4f0adbf49649de9b21ce0ec3daa09f757c3158710231ebf7934c91558eb3962",
-      "size": 317717
-    },
-    {
-      "path": "results/main/pipelined/gemma-4-26b-fixed-capacity.jsonl",
-      "sha256": "de94b696fe26d9be6278bc69a4ecd72ef962e7d2e0f1976d9145f68b1b334192",
-      "size": 1038609
-    },
-    {
-      "path": "results/main/pipelined/gemma-4-26b-routed-capacity.jsonl",
-      "sha256": "b2bc5fb188e10d6c922a28450d5f18e5fcc8d97233dfba8386c84349f488fbf5",
-      "size": 3001876
-    },
-    {
-      "path": "results/main/pipelined/gemma-4-26b-routed-discovery.jsonl",
-      "sha256": "1b1af1206e91df51dd6c58c3df274074b826ed0380864404286774e7302ae6c7",
-      "size": 320409
-    },
-    {
-      "path": "results/main/pipelined/gpt-oss-120b-fixed-capacity.jsonl",
-      "sha256": "014b93e10f2c320cb17af33f5dd17a9a66f7f83a3067512aff2bf7aafce81572",
-      "size": 924066
-    },
-    {
-      "path": "results/main/pipelined/gpt-oss-120b-routed-capacity.jsonl",
-      "sha256": "624d3b8e1c4ff94b1bc24aee594069ce0dede3a5bd8a88d4552d6d5577c9d88e",
-      "size": 2593425
-    },
-    {
-      "path": "results/main/pipelined/gpt-oss-120b-routed-discovery.jsonl",
-      "sha256": "c314c711849c41f2c453f80f360b44a72cc0f347932e1b1acbd379ac95fe839c",
-      "size": 318929
     },
     {
       "path": "results/model-generalization/main/deepseek-v4-flash-fixed-capacity.jsonl",
@@ -1542,21 +1467,6 @@
       "size": 1231283
     },
     {
-      "path": "results/prospective-execution/core/glm-52-primary-capacity.jsonl",
-      "sha256": "daeb45fe099aa8a6c336190dc079205d53ed334383c2fb7eb1f725862f6c37ef",
-      "size": 3245603
-    },
-    {
-      "path": "results/prospective-execution/core/glm-52-primary-discovery.jsonl",
-      "sha256": "ee584eebf150f0e353f4977f3d0ee99b9049e8e8ef4fb686db6060bb35216953",
-      "size": 325979
-    },
-    {
-      "path": "results/prospective-execution/core/glm-52-robustness-capacity.jsonl",
-      "sha256": "5a4fdb056d93905bde0b64b7ba43f1c7063bb9cf258fbe8d7d8a9d5a34b53aa1",
-      "size": 1228275
-    },
-    {
       "path": "results/prospective-execution/core/gpt-56-terra-primary-capacity.jsonl",
       "sha256": "6d162ef37a471a983c000e72819036942fed4308a9002249dd72ebb05dc9a757",
       "size": 3295277
@@ -1572,84 +1482,9 @@
       "size": 1233707
     },
     {
-      "path": "results/prospective-execution/core/ling-30-flash-primary-capacity.jsonl",
-      "sha256": "b9d6548f9ef4ea1e07ba936671d7c9d9151437108ee8741fcfd250bdd33d797f",
-      "size": 2620386
-    },
-    {
-      "path": "results/prospective-execution/core/ling-30-flash-primary-discovery.jsonl",
-      "sha256": "688a9208ade9db4a24f51c607db3992956b2a8241829a7228b9f5b9150348ab4",
-      "size": 331306
-    },
-    {
-      "path": "results/prospective-execution/core/ling-30-flash-robustness-capacity.jsonl",
-      "sha256": "c97867f775e66e8926a171f8245a4861d73142c66a2dc2b5ea95efa0cefb6b0b",
-      "size": 918196
-    },
-    {
-      "path": "results/prospective-execution/core/longcat-20-primary-capacity.jsonl",
-      "sha256": "d96195c3da60061e0326a04537d3c51c805e3f4832895f83ab8c6c397d43f231",
-      "size": 3055007
-    },
-    {
-      "path": "results/prospective-execution/core/longcat-20-primary-discovery.jsonl",
-      "sha256": "f07991dd8666650657f1039cab2a6a4e66296d74791c791be1bb43ace33ab6e4",
-      "size": 328689
-    },
-    {
-      "path": "results/prospective-execution/core/longcat-20-robustness-capacity.jsonl",
-      "sha256": "2bc8e4140e2328f5334a4eb5014c7ff0854450ae0a22e149d662ed18e67ebff5",
-      "size": 1062594
-    },
-    {
-      "path": "results/prospective-execution/core/muse-glimmer-30b-primary-capacity.jsonl",
-      "sha256": "a3eb74cd5c4b925948662aae339d157b89b4e0c252e6ae1b6235817c4895391b",
-      "size": 2860970
-    },
-    {
-      "path": "results/prospective-execution/core/muse-glimmer-30b-primary-discovery.jsonl",
-      "sha256": "c0c068b59c4a26e92147434c0248143cec7ae8a11f698fdc21756bb8fc95988c",
-      "size": 329553
-    },
-    {
-      "path": "results/prospective-execution/core/muse-glimmer-30b-robustness-capacity.jsonl",
-      "sha256": "bd012d2d54a87fe21ccbb903d77a3572a11d2324764fe04e3d3a052308c3f23a",
-      "size": 1010172
-    },
-    {
       "path": "results/prospective-execution/core-v-replication/analysis.json",
       "sha256": "663f14c79a545166f16cb69f856497ae2cf9eef83d39f71c20342d6958b27c30",
       "size": 45505
-    },
-    {
-      "path": "results/prospective-execution/core-v-replication/repeat-1/ling-30-flash-primary-capacity.jsonl",
-      "sha256": "8fa05c28a1f74d57d48af110839dd4f17807ca01a1c35e20416817501f5c0475",
-      "size": 656325
-    },
-    {
-      "path": "results/prospective-execution/core-v-replication/repeat-2/ling-30-flash-primary-capacity.jsonl",
-      "sha256": "14aa64e68ecf24b49f0e4044ba3e823589e3d87326d0e81fc3ea56970e5b63ab",
-      "size": 22294
-    },
-    {
-      "path": "results/prospective-execution/core-v-replication/repeat-2-amendment-3/ling-30-flash-primary-capacity.jsonl",
-      "sha256": "0e7efab38034c28c952ccc2ed29bc8d93298304cd077ae4d2df4853c9c36aff6",
-      "size": 17692
-    },
-    {
-      "path": "results/prospective-execution/core-v-replication/repeat-2-amendment-4/ling-30-flash-primary-capacity.jsonl",
-      "sha256": "8f8f8b69ccf28bc5c519355403e9ab1976676cfdb04dd4d49b68396bfbcef6ca",
-      "size": 22208
-    },
-    {
-      "path": "results/prospective-execution/core-v-replication/repeat-2-amendment-5/ling-30-flash-primary-capacity.jsonl",
-      "sha256": "c26ab46a1921dcd036a674bba2a9d89cdee0ef0297a8cd456172a000a9b61266",
-      "size": 2043
-    },
-    {
-      "path": "results/prospective-execution/core-v-replication/transport-probe.json",
-      "sha256": "1171c849aa00ab1774c5de2cf7604de4c88d061f1d8a9602937ee370ad982d11",
-      "size": 732
     },
     {
       "path": "results/prospective-execution/diagnosis-repair-crossover-1/execution-notes.md",
@@ -1665,16 +1500,6 @@
       "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-1/deepseek-v4-flash-0731-cap4096.jsonl",
       "sha256": "c597571e19122fa29c1c7a4590b8c731189463f6eb3eea8727778d4a4e7f94d4",
       "size": 2799266
-    },
-    {
-      "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-1/glm-52-cap1024.jsonl",
-      "sha256": "e48d8be6633a55c42fd97606331a5d16dbc28ef92c1df22ae4c3785c1cf6acd8",
-      "size": 3130464
-    },
-    {
-      "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-1/glm-52-cap4096.jsonl",
-      "sha256": "713b5d53d54cb0a276ea39ce3384127fc96600d9cf3e0681b84b3f9d1c42c7f0",
-      "size": 3315063
     },
     {
       "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-1/glm-53-flash-cap1024.jsonl",
@@ -1697,26 +1522,6 @@
       "size": 3305422
     },
     {
-      "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-1/ling-30-flash-cap1024.jsonl",
-      "sha256": "220794e3408878ae15a46122e222caf0ffa02dd1defe4627fb651cef190d2b48",
-      "size": 2726999
-    },
-    {
-      "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-1/ling-30-flash-cap4096.jsonl",
-      "sha256": "d76e5b34f6c983e87460249172e989a46ee05a09c78f2d8830e1ac61705f5bf0",
-      "size": 2895499
-    },
-    {
-      "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-1/muse-glimmer-30b-cap1024.jsonl",
-      "sha256": "2964898dc010cc883714df3c4ea14fb845ec171c511dffc8551216bdea350c1c",
-      "size": 2913144
-    },
-    {
-      "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-1/muse-glimmer-30b-cap4096.jsonl",
-      "sha256": "8428d098b928ec45ab18c4822f215caef196b8bb087e50cc8fa62a863492017f",
-      "size": 2409561
-    },
-    {
       "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-1/qwen38-flash-cap1024.jsonl",
       "sha256": "6131b0857408e2788043cd7bd1010cc7faeb24bb11f8f9424cd0c6e3cf16af7f",
       "size": 3092141
@@ -1735,16 +1540,6 @@
       "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-2/deepseek-v4-flash-0731-cap4096.jsonl",
       "sha256": "b444d97a01f13613eadcab22a34bc3496fe616e864f032a9ffbbfde2fb6f9549",
       "size": 2854731
-    },
-    {
-      "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-2/glm-52-cap1024.jsonl",
-      "sha256": "3764a77d72cf0b5bc549f5b4cde236b9280e0c677c90798cd9320f094c936e38",
-      "size": 2026067
-    },
-    {
-      "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-2/glm-52-cap4096.jsonl",
-      "sha256": "ca05395bec9bf325a156b2f0731f062610b8ab09518362368b427c9a29113694",
-      "size": 3334280
     },
     {
       "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-2/glm-53-flash-cap1024.jsonl",
@@ -1767,21 +1562,6 @@
       "size": 3313996
     },
     {
-      "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-2/ling-30-flash-cap1024.jsonl",
-      "sha256": "e277be7dd3a0c01e37313022b69b1c6b07312b4b5e42b1d0fb26476ee592ec92",
-      "size": 2624212
-    },
-    {
-      "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-2/ling-30-flash-cap4096.jsonl",
-      "sha256": "21efdc9da2ab2ab8e95e92b2fd34bcb3201110927e47b9bd28745781ec138aef",
-      "size": 2865349
-    },
-    {
-      "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-2/muse-glimmer-30b-cap1024.jsonl",
-      "sha256": "1e4668c9c87f2ed8a1c5fba89a463e1d8e26d799e3780f332ed406bf3ee56a5d",
-      "size": 2864072
-    },
-    {
       "path": "results/prospective-execution/diagnosis-repair-crossover-1/repeat-2/qwen38-flash-cap1024.jsonl",
       "sha256": "ed691b40ffd090c26a56bf514031ae08709e1a69e16c80c767812a7d5f45c86e",
       "size": 3096195
@@ -1797,19 +1577,9 @@
       "size": 44333
     },
     {
-      "path": "results/prospective-execution/external-validation/gemini-35-flash-lite.jsonl",
-      "sha256": "103e2f673ef82cee149dd58fe216d3c4a16b6db269227cdc675d53c3d485a21f",
-      "size": 39775
-    },
-    {
       "path": "results/prospective-execution/external-validation/gemini-36-flash.jsonl",
       "sha256": "c1f02ad02c86ef26aee78e37091ef7271e05c6788b3f32d9083b32d4547ca44d",
       "size": 39630
-    },
-    {
-      "path": "results/prospective-execution/external-validation/glm-52.jsonl",
-      "sha256": "6ec579428ed663afff3436153fc8c8b3f0c772a7cbf02232cffb78fd416e0606",
-      "size": 36720
     },
     {
       "path": "results/prospective-execution/external-validation/gpt-56-luna.jsonl",
@@ -1822,26 +1592,6 @@
       "size": 34685
     },
     {
-      "path": "results/prospective-execution/external-validation/gpt-oss-120b.jsonl",
-      "sha256": "1c11130eba204c336d6172a57f0abc97d88566325ae26b2a5eb8e0a2a89f8576",
-      "size": 36471
-    },
-    {
-      "path": "results/prospective-execution/external-validation/ling-30-flash.jsonl",
-      "sha256": "3db5327cf70784c2db696e99f56c4c3061115ab74959fdcb8716adc495cc3f60",
-      "size": 37486
-    },
-    {
-      "path": "results/prospective-execution/external-validation/longcat-20.jsonl",
-      "sha256": "40e918a6bc4157e87f08ea81ae540fb06bd7cc73ef3b7e2dcd58fbb6bb77b420",
-      "size": 36967
-    },
-    {
-      "path": "results/prospective-execution/external-validation/muse-glimmer-30b.jsonl",
-      "sha256": "ba2177ed9ebc6134335600453992656a873aa35f001fac4772943830fe5c42c2",
-      "size": 42286
-    },
-    {
       "path": "results/prospective-execution/external-validation/qwen37-flash.jsonl",
       "sha256": "49a66af310690595e303d2eec3c75c2a1ef04c9ee1578fb1a9ef4dcf5126751b",
       "size": 36514
@@ -1852,19 +1602,9 @@
       "size": 197732
     },
     {
-      "path": "results/prospective-execution/frontier/gemini-35-flash-lite-workflow-frontier.jsonl",
-      "sha256": "c49d1fcb9e32ad7b7c8f8cac22dc02acbcaab2e09d08e0d59efd47ccfa10f826",
-      "size": 174499
-    },
-    {
       "path": "results/prospective-execution/frontier/gemini-36-flash-workflow-frontier.jsonl",
       "sha256": "c6e4b750e7b007327ac72977cf0f5bc9b561fd750665e35bb3373f1a51add60f",
       "size": 170274
-    },
-    {
-      "path": "results/prospective-execution/frontier/glm-52-workflow-frontier.jsonl",
-      "sha256": "aa8851250e7e6379ebfcc44951df329d4aa41a8fc6314ab9aaac9e331352741b",
-      "size": 170472
     },
     {
       "path": "results/prospective-execution/frontier/gpt-5.6-luna-routed-workflow-boundary.jsonl",
@@ -1875,26 +1615,6 @@
       "path": "results/prospective-execution/frontier/gpt-56-terra-workflow-frontier.jsonl",
       "sha256": "d53ad4222a093a20b85dc32639fcf8c158f90d53091b29909ee8114cf5922039",
       "size": 202804
-    },
-    {
-      "path": "results/prospective-execution/frontier/gpt-oss-120b-workflow-frontier.jsonl",
-      "sha256": "18f2c80a4f2646f9f3e1a3a574041ff81325fc805c6b68a98b8159ef06023c3f",
-      "size": 98264
-    },
-    {
-      "path": "results/prospective-execution/frontier/ling-30-flash-workflow-frontier.jsonl",
-      "sha256": "136f5dc5e4fde65aca5269e3e8738d702312fa33be546920e809755d1986d429",
-      "size": 158283
-    },
-    {
-      "path": "results/prospective-execution/frontier/longcat-20-workflow-frontier.jsonl",
-      "sha256": "fd04c776fbfb1ce0b1a298d42597b0acd177294fa59ef12035913ce8514ab676",
-      "size": 161770
-    },
-    {
-      "path": "results/prospective-execution/frontier/muse-glimmer-30b-workflow-frontier.jsonl",
-      "sha256": "9fff47ee242c6a0b604865666538ed4297585f9e43b94854155e9c10ceb262a7",
-      "size": 191452
     },
     {
       "path": "results/prospective-execution/frontier/qwen3.7-flash-routed-workflow-boundary.jsonl",
@@ -1912,16 +1632,6 @@
       "size": 488507
     },
     {
-      "path": "results/prospective-execution/repair/gemini-35-flash-lite-interface-guide-capacity.jsonl",
-      "sha256": "bc27558da467104efbd386c253b70954ff094bd079a029051691d8248c3148b1",
-      "size": 330648
-    },
-    {
-      "path": "results/prospective-execution/repair/gemini-35-flash-lite-verification-repair-capacity.jsonl",
-      "sha256": "ae11220f49908f4922662e32cec5da055808e14c57a52c018a25148472102c36",
-      "size": 454589
-    },
-    {
       "path": "results/prospective-execution/repair/gemini-36-flash-interface-guide-capacity.jsonl",
       "sha256": "409c7128ff182727778852f29c9a9195064a93bff82db8b6220350fd235ea3c4",
       "size": 352448
@@ -1930,16 +1640,6 @@
       "path": "results/prospective-execution/repair/gemini-36-flash-verification-repair-capacity.jsonl",
       "sha256": "f8093127a959a6423949483cd14e8dec92c0166f588adfdb9582176a090b4844",
       "size": 444104
-    },
-    {
-      "path": "results/prospective-execution/repair/glm-52-interface-guide-capacity.jsonl",
-      "sha256": "9b4ddf3f283da5aea305a1560e96aed9d886e7fea54a8928ee283f602210f243",
-      "size": 358942
-    },
-    {
-      "path": "results/prospective-execution/repair/glm-52-verification-repair-capacity.jsonl",
-      "sha256": "af4fb21bb33a979897c8a5ad7f9e154585effafeec8ac345ae4adf1cc236b918",
-      "size": 493599
     },
     {
       "path": "results/prospective-execution/repair/gpt-56-luna-interface-guide-capacity.jsonl",
@@ -1962,46 +1662,6 @@
       "size": 478869
     },
     {
-      "path": "results/prospective-execution/repair/gpt-oss-120b-interface-guide-capacity.jsonl",
-      "sha256": "17b1aa83a9c8d8e33e61760ad1c66e01fc7a8a54a66842cd731f9a0ef4e0d0b9",
-      "size": 301999
-    },
-    {
-      "path": "results/prospective-execution/repair/gpt-oss-120b-verification-repair-capacity.jsonl",
-      "sha256": "c02947511b8e6e2096e1d73aff57d36f673d6ef74da94ef03607d969799ca659",
-      "size": 391962
-    },
-    {
-      "path": "results/prospective-execution/repair/ling-30-flash-interface-guide-capacity.jsonl",
-      "sha256": "eac474921599a5524d3063b8bbc0b4abee1a9dee241df0ef5a1ec4adb725b763",
-      "size": 349245
-    },
-    {
-      "path": "results/prospective-execution/repair/ling-30-flash-verification-repair-capacity.jsonl",
-      "sha256": "ebe3d44dd86029195ad62123e26324547f8dffd0bec23b50c5c5c5285f60366a",
-      "size": 446924
-    },
-    {
-      "path": "results/prospective-execution/repair/longcat-20-interface-guide-capacity.jsonl",
-      "sha256": "83bda02a03b10399bfeb1b323b33cb9e91453960bc0e395f77d9e9509a9290c0",
-      "size": 357042
-    },
-    {
-      "path": "results/prospective-execution/repair/longcat-20-verification-repair-capacity.jsonl",
-      "sha256": "dddd6dc022fee757a0fb26cfd57e8f13fa9e983d6a3b6acce3c88cba10c900d8",
-      "size": 491474
-    },
-    {
-      "path": "results/prospective-execution/repair/muse-glimmer-30b-interface-guide-capacity.jsonl",
-      "sha256": "509c5600b4e3b6b264751106173044a61cde3b24bd5b3a8e908209abfea5641a",
-      "size": 352463
-    },
-    {
-      "path": "results/prospective-execution/repair/muse-glimmer-30b-verification-repair-capacity.jsonl",
-      "sha256": "e4d86257dd5ff6d6fb57a192108835d3b85e48f8ecc70631a2639957dc4d1936",
-      "size": 472321
-    },
-    {
       "path": "results/prospective-execution/repair/qwen37-flash-interface-guide-capacity.jsonl",
       "sha256": "78279b2dffab672f2f99ef366d94c003e293c1e66cd63ad1773da3f6c98d98fa",
       "size": 347136
@@ -2017,19 +1677,9 @@
       "size": 596240
     },
     {
-      "path": "results/prospective-execution/sentinel/gemini-35-flash-lite-sentinel.jsonl",
-      "sha256": "a61a5fabdb135a167320f25c5aec64eb7e0db2dc74a325dae417465432936dd5",
-      "size": 527104
-    },
-    {
       "path": "results/prospective-execution/sentinel/gemini-36-flash-sentinel.jsonl",
       "sha256": "36540f801bfd65ed35461ae25cb682fadc4e6eb40db5b895ddc7f931987011f8",
       "size": 576091
-    },
-    {
-      "path": "results/prospective-execution/sentinel/glm-52-sentinel.jsonl",
-      "sha256": "d582e3492d258bfc24bd94228424eac28dea77736003781aa1bd1737e202e007",
-      "size": 588457
     },
     {
       "path": "results/prospective-execution/sentinel/gpt-56-luna-sentinel.jsonl",
@@ -2042,26 +1692,6 @@
       "size": 585203
     },
     {
-      "path": "results/prospective-execution/sentinel/gpt-oss-120b-sentinel.jsonl",
-      "sha256": "482b71614d8fe1edff79d45f7f26cbf0b6a5f7b3482163c9fe7bb22e5206a831",
-      "size": 457439
-    },
-    {
-      "path": "results/prospective-execution/sentinel/ling-30-flash-sentinel.jsonl",
-      "sha256": "0dd94b2a568b267f741258d99f5ff5227f4dde20b3a6afb830c996d33113e79e",
-      "size": 481626
-    },
-    {
-      "path": "results/prospective-execution/sentinel/longcat-20-sentinel.jsonl",
-      "sha256": "28e3fc22f86d78a1ecfa3ad5594ec073fce55ddf92fea67edde32476d04eb5e7",
-      "size": 555512
-    },
-    {
-      "path": "results/prospective-execution/sentinel/muse-glimmer-30b-sentinel.jsonl",
-      "sha256": "a315c8fcd3f69a28b8aba44da5546154c2536e669e710d57680423dd1b3772e5",
-      "size": 487895
-    },
-    {
       "path": "results/prospective-execution/sentinel/qwen37-flash-sentinel.jsonl",
       "sha256": "514db1c11bf13fd8b8364aa752ae4cdf410ce850f693588623e9408b8cb9aa1c",
       "size": 499808
@@ -2070,16 +1700,6 @@
       "path": "results/prospective-execution/structural-repair-holdout/active/deepseek-deepseek-v4-flash-0731.jsonl",
       "sha256": "1e3dd5c744f358a0e4862f5eae860a07aebf169c52a32f7dc9eb4e467cf5b43a",
       "size": 2189373
-    },
-    {
-      "path": "results/prospective-execution/structural-repair-holdout/active/google-gemini-3-5-flash-lite.jsonl",
-      "sha256": "67e70955120f988e39f6f7bfe7755efb782e0a763e960714419bcbe00bed8579",
-      "size": 2201200
-    },
-    {
-      "path": "results/prospective-execution/structural-repair-holdout/active/openai-gpt-oss-120b-maas.jsonl",
-      "sha256": "2ec67d6d9ed38eed4238d8969196dcd1f3beaea255a267188f212f853a0e0d12",
-      "size": 1666041
     },
     {
       "path": "results/prospective-execution/structural-repair-holdout/active/qwen-qwen3-7-flash.jsonl",
@@ -2232,21 +1852,6 @@
       "size": 48647
     },
     {
-      "path": "results/prospective-plans/core-main/glm-52-primary-capacity.json",
-      "sha256": "631c669a3e8c03bedf17eb19ada03c7b669b45c646dc95bdf6544f8defb6d5b3",
-      "size": 136330
-    },
-    {
-      "path": "results/prospective-plans/core-main/glm-52-primary-discovery.json",
-      "sha256": "d0fc684d1406b979d32fa2c620d507a1c9bb9a75c8cdab07317e65c360a4a8b4",
-      "size": 41470
-    },
-    {
-      "path": "results/prospective-plans/core-main/glm-52-robustness-capacity.json",
-      "sha256": "f4462ea4674550e776f8a8c29e039ff84f46bb92776ef137dc2b4c5542f38f4b",
-      "size": 47026
-    },
-    {
       "path": "results/prospective-plans/core-main/gpt-56-terra-primary-capacity.json",
       "sha256": "e49ab87216bc0754b1dd8cb6512a0e8075801f450efed85d08ad11811e346306",
       "size": 139850
@@ -2260,51 +1865,6 @@
       "path": "results/prospective-plans/core-main/gpt-56-terra-robustness-capacity.json",
       "sha256": "b7efb0184feed49be5f081bbe5b03399e66d4597705d355026d5dd602f0bb7ce",
       "size": 48242
-    },
-    {
-      "path": "results/prospective-plans/core-main/ling-30-flash-primary-capacity.json",
-      "sha256": "4415eca1d50ce77bcf6e947b027c729957607f37a016c82c14f95a3f82dfc17d",
-      "size": 142409
-    },
-    {
-      "path": "results/prospective-plans/core-main/ling-30-flash-primary-discovery.json",
-      "sha256": "dd386f0c9a34d155a7c1e22671e010e4a0f7f77dfe04a7d82e54ddc0013ff43f",
-      "size": 44525
-    },
-    {
-      "path": "results/prospective-plans/core-main/ling-30-flash-robustness-capacity.json",
-      "sha256": "28b344f44fe2361171c4164d25f3d17bd4fef390ebbc7be07c171e517b8e88d7",
-      "size": 49073
-    },
-    {
-      "path": "results/prospective-plans/core-main/longcat-20-primary-capacity.json",
-      "sha256": "56056d2d097ccdf51b2cccd5aa3c98ce546d8bfc8c9d13ecef12f6948efb8d30",
-      "size": 139373
-    },
-    {
-      "path": "results/prospective-plans/core-main/longcat-20-primary-discovery.json",
-      "sha256": "e5159810cb2016d1372ac86cc91578ed79ea176b188743759f68085a45fb16eb",
-      "size": 43001
-    },
-    {
-      "path": "results/prospective-plans/core-main/longcat-20-robustness-capacity.json",
-      "sha256": "7b6905cb11cc8943c91ff1103950f59b6d2a9e730db7678574de06122b49ebcb",
-      "size": 48053
-    },
-    {
-      "path": "results/prospective-plans/core-main/muse-glimmer-30b-primary-capacity.json",
-      "sha256": "e9082cb713d802bdbeda05986229e497427ab3344861645a4be4b94d1edcd25e",
-      "size": 140253
-    },
-    {
-      "path": "results/prospective-plans/core-main/muse-glimmer-30b-primary-discovery.json",
-      "sha256": "6ae46e72eb6627944379cd4a3be7766dd4048649caf61168bc7a2a41b7c00fd2",
-      "size": 43449
-    },
-    {
-      "path": "results/prospective-plans/core-main/muse-glimmer-30b-robustness-capacity.json",
-      "sha256": "c960968db205b58fe68d2ada2018c170b579731e5aa0f867d9f39a160b13d023",
-      "size": 48357
     },
     {
       "path": "results/prospective-plans/diagnosis-repair-crossover-1/admission-cap1024.json",
@@ -2325,26 +1885,6 @@
       "path": "results/prospective-plans/diagnosis-repair-crossover-1/deepseek-v4-flash-0731-cap4096-capacity.json",
       "sha256": "46ae106d9d23b8ec4e9d566722b2b1acfbc9bebfcd13dfaea6d50a172605c1a4",
       "size": 144563
-    },
-    {
-      "path": "results/prospective-plans/diagnosis-repair-crossover-1/gemini-35-flash-lite-cap1024-capacity.json",
-      "sha256": "fda2fd664fdb2604c45478cbd2b2e8045347ad9a1504f6cee089e2e8569b53d7",
-      "size": 143260
-    },
-    {
-      "path": "results/prospective-plans/diagnosis-repair-crossover-1/gemini-35-flash-lite-cap4096-capacity.json",
-      "sha256": "cad852afd11a2c41d7b89bd1c4211771ab6c3a4103389e37d08a164a353aec08",
-      "size": 143260
-    },
-    {
-      "path": "results/prospective-plans/diagnosis-repair-crossover-1/glm-52-cap1024-capacity.json",
-      "sha256": "2d2b7e5b5ce5f73d0bf68e294356e66cd013dedc00c9a821334f974b12f2473c",
-      "size": 136317
-    },
-    {
-      "path": "results/prospective-plans/diagnosis-repair-crossover-1/glm-52-cap4096-capacity.json",
-      "sha256": "7f4f4baa0d23301fefe2a3ab81bbe0c8bc9e2c2bf2b4b68e38290756acdae78e",
-      "size": 136317
     },
     {
       "path": "results/prospective-plans/diagnosis-repair-crossover-1/glm-53-flash-cap1024-capacity.json",
@@ -2375,26 +1915,6 @@
       "path": "results/prospective-plans/diagnosis-repair-crossover-1/gpt-56-terra-cap4096-capacity.json",
       "sha256": "5d07d0039fea1ec8cbb896c2946c6dd6147a064043aeb2a51f7fa9602ee2c04d",
       "size": 139807
-    },
-    {
-      "path": "results/prospective-plans/diagnosis-repair-crossover-1/ling-30-flash-cap1024-capacity.json",
-      "sha256": "68899858f1ebc7ad5277c7f29f7d2d15584d04d45770abf11e7e82736122beed",
-      "size": 142382
-    },
-    {
-      "path": "results/prospective-plans/diagnosis-repair-crossover-1/ling-30-flash-cap4096-capacity.json",
-      "sha256": "b92506361457dee31b13b64f3ff506ec3d483ab2d745fc1280f802b13799e4a6",
-      "size": 142382
-    },
-    {
-      "path": "results/prospective-plans/diagnosis-repair-crossover-1/muse-glimmer-30b-cap1024-capacity.json",
-      "sha256": "a373d30d6acdd677b0781f1633e8e009cbdffcdb416c041422b609796456242b",
-      "size": 140211
-    },
-    {
-      "path": "results/prospective-plans/diagnosis-repair-crossover-1/muse-glimmer-30b-cap4096-capacity.json",
-      "sha256": "60e9a65044822b66dc9b5f428baf6502022cb5f6cf684d24e4edc05299b1b848",
-      "size": 140211
     },
     {
       "path": "results/prospective-plans/diagnosis-repair-crossover-1/panel-cap1024.json",
@@ -3788,8 +3308,8 @@
     },
     {
       "path": "tests/benchmark/test_derived_analyses.py",
-      "sha256": "55287aec97b87df0b61cd3064c27193d67c624def653136876f1c92c8ad4f08e",
-      "size": 25420
+      "sha256": "a72563c3d7f5484b652c10e57a276b84e9eeede1b79b2744ea45d39b6bc1a340",
+      "size": 25239
     },
     {
       "path": "tests/benchmark/test_design.py",
@@ -4248,8 +3768,8 @@
     },
     {
       "path": "experiments/analyze_output_cap_campaign.py",
-      "sha256": "2a367b8454a09a0feb80dfaff95a571e87a8527fa44f702469ad14b93e6bbe8e",
-      "size": 19939
+      "sha256": "ca91ff0396855f2f480ad9de8f2bc77533d777d3c18493e59f312e363a10d1c1",
+      "size": 19901
     },
     {
       "path": "experiments/output_cap_campaign.py",
