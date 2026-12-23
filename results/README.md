@@ -24,13 +24,13 @@ incident snapshots are private forensic evidence and are excluded by
   receipts and transport snapshots stay private; offline replay is not
   independent billing verification or a hosted-generation rerun.
 
-- `main/` and `model-generalization/`: immutable completed historical rows.
+- `model-generalization/`: immutable completed historical rows.
 - `candidate-expansion/`: later outcome-frozen configuration blocks. Only
   matrix-complete blocks named by the release manifest have scientific weight.
 - `frontier-model-extension/`: the final extension. Its source map selects only
   complete tranches; incomplete transport attempts remain zero-weight history.
-- `prospective-plans/`: frozen acquisition plans. `core-main/` holds the 18
-  self-hashed core plans that bind 4,752 of the released core rows (the six
+- `prospective-plans/`: frozen acquisition plans. `core-main/` holds the 6
+  self-hashed core plans that bind 1,584 of the released core rows (two
   configurations acquired 2026-08-13);
   `structural-repair-holdout/plan.redacted.json` is the structural plan released
   with one documented redaction (a hosted project number in two endpoint URLs,
@@ -40,27 +40,13 @@ incident snapshots are private forensic evidence and are excluded by
 - `prospective-execution/core-v-replication/`: the repeated-core study that
   terminated at 97/768, reported only as an incomplete study and never as a
   model result or repeated effect. `analysis.json` records `rows_observed: 97`
-  against `rows_planned: 768`, computed as 768 minus the 671
-  `replication_condition_id`s the plan never bound to a scored row. The 108
-  released rows carry 108 distinct `replication_condition_id`s spread across
-  four `replication_plan_hash` generations — 99 rows under the base generation
-  (zero of which are `provider_failure`) and 9 across three later
-  transport-recovery amendments (8 of which are `provider_failure`, including
-  the sole generation `analysis.json` itself records as its own `plan_hash`).
-  None of the 108 released IDs appear among the 671 missing ones, and
-  `row_binding_failures` flags exactly one released row. Reconciling which of
-  the 108 released rows the plan's own accounting binds against which of the
-  768 planned slots requires the plan itself and its five amendments, which are
-  retained privately (`prospective-plans/core-v-replication/plan.json`, table
-  below); the plan-eligibility rule that turns the released rows into the
-  counted 97 is therefore not independently reproducible from this public
-  tree, and the honest restatement is: 108 rows released, 97 counted against
-  the 768-row plan. The 108 saved rows carry their own token usage
-  (1,857,571 prompt + 104,648 completion). The closure accounting also recorded
-  provider account balances and is retained privately, so no monetary figure is
-  published here.
+  against `rows_planned: 768`. The scored rows belong to a configuration outside
+  the 21-configuration panel and are not part of this repository, so the count
+  cannot be recomputed from this tree. The plan, its five amendments and the
+  closure accounting are retained privately.
 - `prospective-execution/diagnosis-repair-crossover-1/`: separate two-cap,
-  repeated-execution follow-up on seven configurations. Frozen plans are in
+  repeated-execution follow-up. Its frozen protocol names seven configurations;
+  the released rows cover the four in the 21-configuration panel. Frozen plans are in
   the correspondingly named `prospective-plans/` directory. The analysis is
   `reporting-panel-2026-10-13-final21/crossover-campaign.json`; its registered
   manipulation check failed, so the arm estimates are descriptive and do not alter the original panel.
@@ -81,14 +67,15 @@ incident snapshots are private forensic evidence and are excluded by
   table; the private cost ledgers, runner logs and locks are not needed to
   reproduce it.
 - `external-menu-intervention/`: auxiliary external-mechanism evidence with a
-  nonconcurrent baseline and zero confirmatory weight. `execution/` holds every
-  scored row; `analysis.json` is released and records the SHA-256 of each input
-  it consumed, but its frozen plan (`plan.json`) and the two transport-exclusion
-  amendments are withheld because they name a configuration removed from the
-  authoritative public panel. The analysis is therefore released with recorded
-  input digests but is reproducible only from the private plan inputs.
+  nonconcurrent baseline and zero confirmatory weight. `execution/` holds the
+  scored rows of the five configurations in the 21-configuration panel, and
+  their analysis is
+  `reporting-panel-2026-10-13-final21/historical-toolsandbox-menu.json`. The
+  frozen plan (`plan.json`) and the two transport-exclusion amendments are
+  withheld because they name a configuration outside the public panel, so the
+  analysis can be checked against the rows but not regenerated from this tree.
 
-`execution.proxy_url` (`http://127.0.0.1:7890`) appears in 19 released plan
+`execution.proxy_url` (`http://127.0.0.1:7890`) appears in 7 released plan
 files. It records the local outbound proxy used during acquisition and carries
 no account-identifying information.
 
