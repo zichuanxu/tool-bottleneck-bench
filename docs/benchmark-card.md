@@ -193,7 +193,8 @@ Two earlier prospective studies, a repeated-core experiment
 (`results/prospective-execution/core-v-replication/`) and a targeted
 visible-menu-by-workflow repeat
 (`results/prospective-plans/targeted-vw-full-panel-repeat-recovery-1/`), are
-closed with no estimate; neither contributes a number. The episode-budget
+closed with no estimate; neither contributes a number. The scored rows of the
+first are not part of this repository. The episode-budget
 replication of the 14- and 30-call frontier cells was never opened.
 
 ## Recovery episodes and private records
@@ -234,20 +235,16 @@ Every entry above is a **private forensic or acquisition record whose hash is
 recorded in the release but is not checkable from it**.
 
 **One released analysis is therefore not regenerable from the public tree.**
-`results/external-menu-intervention/analysis.json` is shipped as a released
-artifact and records the SHA-256 of every input it consumed, but the plan
-those inputs include is withheld because it names a configuration outside
-the public panel (the release builder enforces this by name, so the name itself
-is not reproduced here):
-`results/external-menu-intervention/plan.json` (private) with its two
-transport-exclusion amendments, all listed in the table above.
-The rows that analysis scores (`results/external-menu-intervention/execution/`)
-are released in full, so the numbers can be checked against the rows; only the
-frozen plan bundle is private. The 21-configuration
-analysis root carries byte-preserved historical outputs
-(`toolsandbox-external-validation.json`, `historical-toolsandbox-menu.json` and
-`structural-repair-holdout.json`); they are not recomputed on the
-21-configuration panel.
+`historical-toolsandbox-menu.json` in the 21-configuration analysis root scores
+the rows under `results/external-menu-intervention/execution/` and the reused
+baselines under `results/prospective-execution/external-validation/`. Both are
+released for its five configurations, so the numbers can be checked against the
+rows. The frozen plan is withheld because it names a configuration outside the
+public panel: `results/external-menu-intervention/plan.json` (private) with its
+two transport-exclusion amendments, all listed in the table above. That
+analysis, `toolsandbox-external-validation.json` and
+`structural-repair-holdout.json` are byte-preserved historical outputs; they are
+not recomputed on the 21-configuration panel.
 
 **One plan is released with a documented redaction.** The structural repair
 holdout plan is published as

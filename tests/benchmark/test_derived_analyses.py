@@ -499,16 +499,16 @@ class ReplayRegistrationTest(unittest.TestCase):
             rows = [{"usage": {"prompt_tokens": 100, "completion_tokens": 10},
                      "errors": ["provider_http_520"] if i < 11 else []}
                     for i in range(50)]
-            (repeat / "muse-glimmer-30b-cap4096.jsonl").write_text(
+            (repeat / "qwen38-flash-cap4096.jsonl").write_text(
                 "\n".join(json.dumps(row) for row in rows) + "\n")
             with patch.object(crossover, "EXECUTION", root):
                 without = crossover._execution_accounting()
                 (root / "cost-ledger.json").write_text('{"spent_usd":999,"quarantined":[]}')
                 with_private = crossover._execution_accounting()
             self.assertEqual(without, with_private)
-            self.assertEqual(without["quarantined"], [("muse-glimmer-30b", "cap4096")])
+            self.assertEqual(without["quarantined"], [("qwen38-flash", "cap4096")])
             self.assertEqual(without["jobs"][0]["transport_failures"], 11)
-            self.assertAlmostEqual(without["spent_usd"], 0.0021)
+            self.assertAlmostEqual(without["spent_usd"], 0.001)
 
     def test_unestimable_crossover_is_valid_json_not_nan(self) -> None:
         block = crossover._stratum_block([], 10, 1, "B")
@@ -522,10 +522,6 @@ class ReplayRegistrationTest(unittest.TestCase):
         for name in ("toolsandbox-external-validation.json", "external-menu-intervention-analysis.json"):
             self.assertNotIn(name, replay.BASE_OUTPUTS)
         self.assertFalse(hasattr(replay, "COMMITTED_ELSEWHERE"))
-        for released in (
-            replay.ROOT / "results/external-menu-intervention/analysis.json",
-        ):
-            self.assertTrue(released.exists(), released)
 
     def test_new_analyses_are_bound_to_a_released_protocol_note(self) -> None:
         for path in (mechanisms.DEFAULT_PROTOCOL, sensitivity.DEFAULT_PROTOCOL):
