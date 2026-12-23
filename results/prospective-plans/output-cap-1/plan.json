@@ -1,0 +1,325 @@
+{
+ "arms": {
+  "cap1024": {
+   "cap": 1024,
+   "max_total_tokens": 128000,
+   "menus": [
+    8,
+    128
+   ],
+   "name": "cap1024",
+   "narrow": true,
+   "thinking": true
+  },
+  "cap16384": {
+   "cap": 16384,
+   "max_total_tokens": 128000,
+   "menus": [
+    8,
+    128
+   ],
+   "name": "cap16384",
+   "narrow": true,
+   "thinking": true
+  },
+  "cap4096": {
+   "cap": 4096,
+   "max_total_tokens": 128000,
+   "menus": [
+    8,
+    128
+   ],
+   "name": "cap4096",
+   "narrow": true,
+   "thinking": true
+  },
+  "full16384": {
+   "cap": 16384,
+   "max_total_tokens": 400000,
+   "menus": [
+    128
+   ],
+   "name": "full16384",
+   "narrow": false,
+   "thinking": true
+  },
+  "off1024": {
+   "cap": 1024,
+   "max_total_tokens": 128000,
+   "menus": [
+    8,
+    128
+   ],
+   "name": "off1024",
+   "narrow": true,
+   "thinking": false
+  }
+ },
+ "campaign": "output-cap-1",
+ "ceiling_usd": 80.0,
+ "episodes": {
+  "deepseek-v41-flash-1214": {
+   "cap1024": 288,
+   "cap16384": 288,
+   "cap4096": 288,
+   "full16384": 144,
+   "off1024": 288
+  },
+  "gemini-38-flash": {
+   "cap1024": 288,
+   "cap16384": 288,
+   "cap4096": 288
+  },
+  "gemini-helium": {
+   "cap1024": 144,
+   "cap16384": 144,
+   "cap4096": 144
+  },
+  "gpt-6-luna": {
+   "cap1024": 288,
+   "cap16384": 288,
+   "cap4096": 288
+  },
+  "gpt-61-terra": {
+   "cap1024": 144,
+   "cap16384": 144,
+   "cap4096": 144
+  },
+  "hy4-flash": {
+   "cap1024": 288,
+   "cap16384": 288,
+   "cap4096": 288,
+   "full16384": 144,
+   "off1024": 288
+  },
+  "minimax-m31-flash": {
+   "cap1024": 288,
+   "cap16384": 288,
+   "cap4096": 288
+  },
+  "mistral-5-flash": {
+   "cap1024": 288,
+   "cap16384": 288,
+   "cap4096": 288,
+   "full16384": 144
+  },
+  "muse-ember-11": {
+   "cap1024": 288,
+   "cap16384": 288,
+   "cap4096": 288
+  },
+  "nemotron-35-super": {
+   "cap1024": 288,
+   "cap16384": 288,
+   "cap4096": 288,
+   "off1024": 288
+  },
+  "qwen4-35b": {
+   "cap1024": 288,
+   "cap16384": 288,
+   "cap4096": 288,
+   "full16384": 144,
+   "off1024": 288
+  }
+ },
+ "job_order_hash": "a38b520146044e9468e7711f754dee2e05b664af41fdf0079aa6e48ce7f467e3",
+ "models": [
+  {
+   "accepted": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "deepseek/deepseek-v4.1-flash-20261214"
+   ],
+   "extra_arms": [
+    "off1024",
+    "full16384"
+   ],
+   "group": "new",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "omit_seed": false,
+   "omit_temperature": false,
+   "price_in": 0.098,
+   "price_out": 0.294,
+   "repeats": 2,
+   "route": "deepinfra/fp8",
+   "slug": "deepseek-v41-flash-1214"
+  },
+  {
+   "accepted": [
+    "mistralai/mistral-5-flash",
+    "mistralai/mistral-5-flash-20261217"
+   ],
+   "extra_arms": [
+    "full16384"
+   ],
+   "group": "new",
+   "model": "mistralai/mistral-5-flash",
+   "omit_seed": false,
+   "omit_temperature": true,
+   "price_in": 0.105,
+   "price_out": 0.3,
+   "repeats": 2,
+   "route": "mistral/zdr",
+   "slug": "mistral-5-flash"
+  },
+  {
+   "accepted": [
+    "qwen/qwen4-35b-a3b",
+    "qwen/qwen4-35b-a3b-20261203"
+   ],
+   "extra_arms": [
+    "off1024",
+    "full16384"
+   ],
+   "group": "new",
+   "model": "qwen/qwen4-35b-a3b",
+   "omit_seed": false,
+   "omit_temperature": false,
+   "price_in": 0.045,
+   "price_out": 0.268,
+   "repeats": 2,
+   "route": "io-net/fp8",
+   "slug": "qwen4-35b"
+  },
+  {
+   "accepted": [
+    "tencent/hy4-flash",
+    "tencent/hy4-flash-20261116"
+   ],
+   "extra_arms": [
+    "off1024",
+    "full16384"
+   ],
+   "group": "new",
+   "model": "tencent/hy4-flash",
+   "omit_seed": false,
+   "omit_temperature": false,
+   "price_in": 0.07,
+   "price_out": 0.281,
+   "repeats": 2,
+   "route": "deepinfra/fp8",
+   "slug": "hy4-flash"
+  },
+  {
+   "accepted": [
+    "meta/muse-ember-1.1",
+    "meta/muse-ember-1.1-20261208"
+   ],
+   "extra_arms": [],
+   "group": "new",
+   "model": "meta/muse-ember-1.1",
+   "omit_seed": true,
+   "omit_temperature": false,
+   "price_in": 0.07,
+   "price_out": 0.35,
+   "repeats": 2,
+   "route": "meta",
+   "slug": "muse-ember-11"
+  },
+  {
+   "accepted": [
+    "minimax/minimax-m3.1-flash",
+    "minimax/minimax-m3.1-flash-20261019"
+   ],
+   "extra_arms": [],
+   "group": "new",
+   "model": "minimax/minimax-m3.1-flash",
+   "omit_seed": false,
+   "omit_temperature": false,
+   "price_in": 0.15,
+   "price_out": 0.6,
+   "repeats": 2,
+   "route": "parasail/fp8",
+   "slug": "minimax-m31-flash"
+  },
+  {
+   "accepted": [
+    "nvidia/nemotron-3.5-super-vl",
+    "nvidia/nemotron-3.5-super-vl-20261015"
+   ],
+   "extra_arms": [
+    "off1024"
+   ],
+   "group": "new",
+   "model": "nvidia/nemotron-3.5-super-vl",
+   "omit_seed": false,
+   "omit_temperature": false,
+   "price_in": 0.1,
+   "price_out": 0.4,
+   "repeats": 2,
+   "route": "crusoe/bf16",
+   "slug": "nemotron-35-super"
+  },
+  {
+   "accepted": [
+    "openai/gpt-6.1-terra",
+    "openai/gpt-6.1-terra-20261026"
+   ],
+   "extra_arms": [],
+   "group": "stronger",
+   "model": "openai/gpt-6.1-terra",
+   "omit_seed": false,
+   "omit_temperature": true,
+   "price_in": 0.5,
+   "price_out": 2.5,
+   "repeats": 1,
+   "route": "openai/flex",
+   "slug": "gpt-61-terra"
+  },
+  {
+   "accepted": [
+    "google/gemini-helium",
+    "google/gemini-helium-20261218"
+   ],
+   "extra_arms": [],
+   "group": "stronger",
+   "model": "google/gemini-helium",
+   "omit_seed": false,
+   "omit_temperature": false,
+   "price_in": 0.75,
+   "price_out": 3.75,
+   "repeats": 1,
+   "route": "google-ai-studio/flex",
+   "slug": "gemini-helium"
+  },
+  {
+   "accepted": [
+    "google/gemini-3.8-flash",
+    "google/gemini-3.8-flash-20260902"
+   ],
+   "extra_arms": [],
+   "group": "october",
+   "model": "google/gemini-3.8-flash",
+   "omit_seed": true,
+   "omit_temperature": false,
+   "price_in": 0.75,
+   "price_out": 3.75,
+   "repeats": 2,
+   "route": "google-ai-studio",
+   "slug": "gemini-38-flash"
+  },
+  {
+   "accepted": [
+    "openai/gpt-6-luna",
+    "openai/gpt-6-luna-20260922"
+   ],
+   "extra_arms": [],
+   "group": "october",
+   "model": "openai/gpt-6-luna",
+   "omit_seed": true,
+   "omit_temperature": true,
+   "price_in": 0.1,
+   "price_out": 0.5,
+   "repeats": 2,
+   "route": "openai",
+   "slug": "gpt-6-luna"
+  }
+ ],
+ "package_hash": "a24eaee22f4c5f865d898a992f150d4700994e875699e7e6d477d9a83e048fcf",
+ "plan_hash": "1069208c51635d8fdd3134798d7337071b2cda27b2b36555b1365d017753a4bc",
+ "protocol": "protocols/output-cap-campaign-2026-12-23.md",
+ "protocol_hash": "0839669f3eb2ac0d55c791278ec85f9347a723b84b6c866b058c6b5d00cc0769",
+ "runner_hash": "0ba393f6e568dfc25213e694f9af749871ca6673868f9da394ca9e811b34acf7",
+ "schema": "bottleneckbench-output-cap-plan-v1",
+ "source_hash": "0031531a37a334ebbaaeee32509a0acf954823f6b8673c35462fedb605adc8c3",
+ "task_manifest_hash": "5fa0d3247c292a593e0792a2d14669b5f69beb637e80c238f5304f405b67413c"
+}

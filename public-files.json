@@ -523,8 +523,8 @@
     },
     {
       "path": "results/README.md",
-      "sha256": "74400a68047ebe032bafa3cae6fa70b8ffbf546c188140b5aa47fc56fff24acb",
-      "size": 6486
+      "sha256": "e370294b553fb5c25c8f4a8f52062b887f00a7c893e1957d85b1a9bbe0704ca4",
+      "size": 6884
     },
     {
       "path": "results/candidate-expansion/execution/core/deepseek-v4-pro-0813-primary-capacity.jsonl",
@@ -4245,6 +4245,111 @@
       "path": "vendor/tool-sandbox/tool_sandbox/tools/utilities.py",
       "sha256": "7133d2cade24c0a5c3bf990d09f685446ff7037ab5062edca0ed7db19cc2b3e7",
       "size": 8671
+    },
+    {
+      "path": "experiments/analyze_output_cap_campaign.py",
+      "sha256": "2a367b8454a09a0feb80dfaff95a571e87a8527fa44f702469ad14b93e6bbe8e",
+      "size": 19939
+    },
+    {
+      "path": "experiments/output_cap_campaign.py",
+      "sha256": "c0eb49d59442e3a50356cd1d188cf9931241afccd53400855939d3595ed5a24a",
+      "size": 39798
+    },
+    {
+      "path": "experiments/output_cap_labels.py",
+      "sha256": "5bb8e2ae49124f26855421c079e411bc464538ceaeceba4e2432775c2855ad20",
+      "size": 8756
+    },
+    {
+      "path": "protocols/output-cap-campaign-2026-12-23.md",
+      "sha256": "324422652473467b62baf8b9c4c82c4077387c739927938e7d6c5b54adbf6c6b",
+      "size": 10829
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/analysis/readings.json",
+      "sha256": "c6160f6f02863e83652d24a993abff46fcf0f65e54250d1e95b111c4d61a6dd3",
+      "size": 97226
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/analysis/scores.csv",
+      "sha256": "fcd0333b9e0792848cb635364af8600bba6d278041e722c9b84caa296efd9843",
+      "size": 6341
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/episodes/deepseek-v41-flash-1214.jsonl",
+      "sha256": "4ac6b5cd056261b5160d810aa16ec03879a9f18a38d7aa3053e9c0240192f33b",
+      "size": 11793959
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/episodes/gemini-38-flash.jsonl",
+      "sha256": "1fffad58590a6b22a492429145ce0ddf134b09e06f830f40eb27bc505a8ddee2",
+      "size": 7328133
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/episodes/gemini-helium.jsonl",
+      "sha256": "18609445f128208fce56f5b8efd52494532b59592e24028a2142dc103a5db230",
+      "size": 3724434
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/episodes/gpt-6-luna.jsonl",
+      "sha256": "27e25876b146372a04f2e595595fd5c606afdde44d442fcca6555ee9f562690c",
+      "size": 7410168
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/episodes/gpt-61-terra.jsonl",
+      "sha256": "03c57baff4fe65e14fef87e3e7ef59804584433795a0c1fe23217f5622475fef",
+      "size": 3833859
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/episodes/hy4-flash.jsonl",
+      "sha256": "02dc4a943fbbf178d0a1ec801b7103523422ac2329eb8bd133ca49a0281e85dc",
+      "size": 11018288
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/episodes/minimax-m31-flash.jsonl",
+      "sha256": "0d6cacf491027926fd7f46b12ff6bcbac246d5c2ddaa5ce8638e162a9df01101",
+      "size": 7924767
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/episodes/mistral-5-flash.jsonl",
+      "sha256": "a5f4ac19f7e0654b243da748143f01755c4824dec18fce7e7f4110e7258bd407",
+      "size": 8929156
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/episodes/muse-ember-11.jsonl",
+      "sha256": "6a37a8af81903711a20ed6d56c77c90c3273d8a7814f779e179e7e9c7b38726b",
+      "size": 6320358
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/episodes/nemotron-35-super.jsonl",
+      "sha256": "0cca2b3bfb8c6001f58f7346d02313bdb084468f8b65288f6b8a4768d4a9a5c2",
+      "size": 10000810
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/episodes/qwen4-35b.jsonl",
+      "sha256": "0bbcf48894501894a0b48f4a5c9946449f3c5d46d8b1f9443fbb7d3e5c59a6d1",
+      "size": 11166217
+    },
+    {
+      "path": "results/prospective-execution/output-cap-1/execution-notes.md",
+      "sha256": "ccc2f6b6c74e732feed5d9312ce0cc06e415a88d1e2af7a3fdbc1734395c7185",
+      "size": 2203
+    },
+    {
+      "path": "results/prospective-plans/output-cap-1/plan.json",
+      "sha256": "41fcec68640d9d4f9c63629c8d4523845b201e2f1e57bcb50125a0c2c5dcacaf",
+      "size": 6683
+    },
+    {
+      "path": "tests/benchmark/test_output_cap_analysis.py",
+      "sha256": "d51dff8d2eb5b19bed1e2a31a9302ca1d5f735e01af291e89e5fed96544aa28f",
+      "size": 10570
+    },
+    {
+      "path": "tests/benchmark/test_output_cap_campaign.py",
+      "sha256": "b8c72ed9c32fd3177789701cbcf9e52c7ec18731cb008ff46de576858524b173",
+      "size": 23019
     }
   ]
 }

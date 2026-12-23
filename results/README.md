@@ -80,6 +80,11 @@ incident snapshots are private forensic evidence and are excluded by
   one sweep and recomputes usage cost from the rows and the frozen price
   table; the private cost ledgers, runner logs and locks are not needed to
   reproduce it.
+- `prospective-execution/output-cap-1/`: eleven configurations at output caps of
+  1,024, 4,096 and 16,384 tokens with 8 and 128 visible tools, plus thinking-off
+  and full-menu arms (10,368 episodes). Released: the scored rows, the readings
+  and the execution notes; the frozen plan is in `prospective-plans/output-cap-1/`.
+  `experiments/analyze_output_cap_campaign.py` recomputes the readings.
 - `external-menu-intervention/`: auxiliary external-mechanism evidence with a
   nonconcurrent baseline and zero confirmatory weight. `execution/` holds every
   scored row; `analysis.json` is released and records the SHA-256 of each input

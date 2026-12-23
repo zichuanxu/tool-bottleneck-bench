@@ -1,0 +1,5984 @@
+{
+ "schema": "bottleneckbench-output-cap-analysis-v1",
+ "campaign": "output-cap-1",
+ "complete": true,
+ "coverage": {
+  "deepseek-v41-flash-1214": {
+   "planned": {
+    "off1024": 288,
+    "cap1024": 288,
+    "full16384": 144,
+    "cap16384": 288,
+    "cap4096": 288
+   },
+   "missing": {
+    "off1024": 0,
+    "cap1024": 0,
+    "full16384": 0,
+    "cap16384": 0,
+    "cap4096": 0
+   },
+   "flagged": false
+  },
+  "mistral-5-flash": {
+   "planned": {
+    "cap1024": 288,
+    "cap16384": 288,
+    "cap4096": 288,
+    "full16384": 144
+   },
+   "missing": {
+    "cap1024": 0,
+    "cap16384": 0,
+    "cap4096": 0,
+    "full16384": 0
+   },
+   "flagged": false
+  },
+  "qwen4-35b": {
+   "planned": {
+    "cap4096": 288,
+    "cap1024": 288,
+    "off1024": 288,
+    "cap16384": 288,
+    "full16384": 144
+   },
+   "missing": {
+    "cap4096": 0,
+    "cap1024": 0,
+    "off1024": 0,
+    "cap16384": 0,
+    "full16384": 0
+   },
+   "flagged": false
+  },
+  "hy4-flash": {
+   "planned": {
+    "cap1024": 288,
+    "cap16384": 288,
+    "off1024": 288,
+    "cap4096": 288,
+    "full16384": 144
+   },
+   "missing": {
+    "cap1024": 0,
+    "cap16384": 0,
+    "off1024": 0,
+    "cap4096": 0,
+    "full16384": 0
+   },
+   "flagged": false
+  },
+  "muse-ember-11": {
+   "planned": {
+    "cap16384": 288,
+    "cap4096": 288,
+    "cap1024": 288
+   },
+   "missing": {
+    "cap16384": 0,
+    "cap4096": 0,
+    "cap1024": 0
+   },
+   "flagged": false
+  },
+  "minimax-m31-flash": {
+   "planned": {
+    "cap16384": 288,
+    "cap1024": 288,
+    "cap4096": 288
+   },
+   "missing": {
+    "cap16384": 0,
+    "cap1024": 0,
+    "cap4096": 0
+   },
+   "flagged": false
+  },
+  "nemotron-35-super": {
+   "planned": {
+    "cap16384": 288,
+    "cap1024": 288,
+    "cap4096": 288,
+    "off1024": 288
+   },
+   "missing": {
+    "cap16384": 0,
+    "cap1024": 0,
+    "cap4096": 0,
+    "off1024": 0
+   },
+   "flagged": false
+  },
+  "gpt-61-terra": {
+   "planned": {
+    "cap16384": 144,
+    "cap1024": 144,
+    "cap4096": 144
+   },
+   "missing": {
+    "cap16384": 0,
+    "cap1024": 0,
+    "cap4096": 0
+   },
+   "flagged": false
+  },
+  "gemini-helium": {
+   "planned": {
+    "cap1024": 144,
+    "cap16384": 144,
+    "cap4096": 144
+   },
+   "missing": {
+    "cap1024": 0,
+    "cap16384": 0,
+    "cap4096": 0
+   },
+   "flagged": false
+  },
+  "gemini-38-flash": {
+   "planned": {
+    "cap4096": 288,
+    "cap1024": 288,
+    "cap16384": 288
+   },
+   "missing": {
+    "cap4096": 0,
+    "cap1024": 0,
+    "cap16384": 0
+   },
+   "flagged": false
+  },
+  "gpt-6-luna": {
+   "planned": {
+    "cap1024": 288,
+    "cap16384": 288,
+    "cap4096": 288
+   },
+   "missing": {
+    "cap1024": 0,
+    "cap16384": 0,
+    "cap4096": 0
+   },
+   "flagged": false
+  }
+ },
+ "R1_rankings_4096_16384_128_tools": {
+  "caps": [
+   "cap4096",
+   "cap16384"
+  ],
+  "menu": 128,
+  "left_out": [
+   "minimax-m31-flash"
+  ],
+  "pairs": 45,
+  "reversed": [
+   {
+    "pair": [
+     "deepseek-v41-flash-1214",
+     "muse-ember-11"
+    ],
+    "cap4096": {
+     "estimate": 32.64,
+     "ci95": [
+      16.67,
+      48.61
+     ]
+    },
+    "cap16384": {
+     "estimate": -14.58,
+     "ci95": [
+      -27.08,
+      -3.47
+     ]
+    }
+   },
+   {
+    "pair": [
+     "mistral-5-flash",
+     "muse-ember-11"
+    ],
+    "cap4096": {
+     "estimate": 37.5,
+     "ci95": [
+      22.92,
+      52.08
+     ]
+    },
+    "cap16384": {
+     "estimate": -13.89,
+     "ci95": [
+      -25.0,
+      -4.17
+     ]
+    }
+   },
+   {
+    "pair": [
+     "hy4-flash",
+     "muse-ember-11"
+    ],
+    "cap4096": {
+     "estimate": 31.94,
+     "ci95": [
+      18.06,
+      45.83
+     ]
+    },
+    "cap16384": {
+     "estimate": -15.28,
+     "ci95": [
+      -25.0,
+      -6.94
+     ]
+    }
+   }
+  ],
+  "order_changed_pairs": 11,
+  "model_in_every_reversal": [
+   "muse-ember-11"
+  ],
+  "order": {
+   "cap4096": [
+    "gemini-38-flash",
+    "gpt-61-terra",
+    "gpt-6-luna",
+    "gemini-helium",
+    "qwen4-35b",
+    "mistral-5-flash",
+    "deepseek-v41-flash-1214",
+    "hy4-flash",
+    "nemotron-35-super",
+    "muse-ember-11"
+   ],
+   "cap16384": [
+    "gpt-61-terra",
+    "gemini-38-flash",
+    "gemini-helium",
+    "muse-ember-11",
+    "qwen4-35b",
+    "gpt-6-luna",
+    "nemotron-35-super",
+    "mistral-5-flash",
+    "deepseek-v41-flash-1214",
+    "hy4-flash"
+   ]
+  },
+  "holds": false
+ },
+ "R1_beside_1024_16384_128_tools": {
+  "caps": [
+   "cap1024",
+   "cap16384"
+  ],
+  "menu": 128,
+  "left_out": [
+   "minimax-m31-flash"
+  ],
+  "pairs": 45,
+  "reversed": [
+   {
+    "pair": [
+     "deepseek-v41-flash-1214",
+     "muse-ember-11"
+    ],
+    "cap1024": {
+     "estimate": 70.83,
+     "ci95": [
+      59.03,
+      81.94
+     ]
+    },
+    "cap16384": {
+     "estimate": -14.58,
+     "ci95": [
+      -27.08,
+      -3.47
+     ]
+    }
+   },
+   {
+    "pair": [
+     "deepseek-v41-flash-1214",
+     "gemini-38-flash"
+    ],
+    "cap1024": {
+     "estimate": 20.14,
+     "ci95": [
+      8.33,
+      31.94
+     ]
+    },
+    "cap16384": {
+     "estimate": -16.67,
+     "ci95": [
+      -27.78,
+      -6.94
+     ]
+    }
+   },
+   {
+    "pair": [
+     "mistral-5-flash",
+     "muse-ember-11"
+    ],
+    "cap1024": {
+     "estimate": 76.39,
+     "ci95": [
+      64.58,
+      86.81
+     ]
+    },
+    "cap16384": {
+     "estimate": -13.89,
+     "ci95": [
+      -25.0,
+      -4.17
+     ]
+    }
+   },
+   {
+    "pair": [
+     "mistral-5-flash",
+     "gemini-38-flash"
+    ],
+    "cap1024": {
+     "estimate": 25.69,
+     "ci95": [
+      11.81,
+      38.89
+     ]
+    },
+    "cap16384": {
+     "estimate": -15.97,
+     "ci95": [
+      -26.39,
+      -7.64
+     ]
+    }
+   },
+   {
+    "pair": [
+     "qwen4-35b",
+     "gemini-38-flash"
+    ],
+    "cap1024": {
+     "estimate": 31.94,
+     "ci95": [
+      18.75,
+      44.44
+     ]
+    },
+    "cap16384": {
+     "estimate": -8.33,
+     "ci95": [
+      -15.97,
+      -2.08
+     ]
+    }
+   },
+   {
+    "pair": [
+     "hy4-flash",
+     "muse-ember-11"
+    ],
+    "cap1024": {
+     "estimate": 36.81,
+     "ci95": [
+      24.31,
+      49.31
+     ]
+    },
+    "cap16384": {
+     "estimate": -15.28,
+     "ci95": [
+      -25.0,
+      -6.94
+     ]
+    }
+   },
+   {
+    "pair": [
+     "gemini-38-flash",
+     "gpt-6-luna"
+    ],
+    "cap1024": {
+     "estimate": -34.72,
+     "ci95": [
+      -47.92,
+      -21.53
+     ]
+    },
+    "cap16384": {
+     "estimate": 8.33,
+     "ci95": [
+      2.78,
+      15.3
+     ]
+    }
+   }
+  ],
+  "order_changed_pairs": 17,
+  "model_in_every_reversal": [],
+  "order": {
+   "cap1024": [
+    "gpt-61-terra",
+    "gpt-6-luna",
+    "qwen4-35b",
+    "mistral-5-flash",
+    "gemini-helium",
+    "deepseek-v41-flash-1214",
+    "nemotron-35-super",
+    "gemini-38-flash",
+    "hy4-flash",
+    "muse-ember-11"
+   ],
+   "cap16384": [
+    "gpt-61-terra",
+    "gemini-38-flash",
+    "gemini-helium",
+    "muse-ember-11",
+    "qwen4-35b",
+    "gpt-6-luna",
+    "nemotron-35-super",
+    "mistral-5-flash",
+    "deepseek-v41-flash-1214",
+    "hy4-flash"
+   ]
+  },
+  "holds": true
+ },
+ "R1_beside_4096_16384_8_tools": {
+  "caps": [
+   "cap4096",
+   "cap16384"
+  ],
+  "menu": 8,
+  "left_out": [
+   "minimax-m31-flash"
+  ],
+  "pairs": 45,
+  "reversed": [],
+  "order_changed_pairs": 1,
+  "model_in_every_reversal": [],
+  "order": {
+   "cap4096": [
+    "gpt-61-terra",
+    "gemini-38-flash",
+    "gemini-helium",
+    "muse-ember-11",
+    "gpt-6-luna",
+    "nemotron-35-super",
+    "qwen4-35b",
+    "hy4-flash",
+    "mistral-5-flash",
+    "deepseek-v41-flash-1214"
+   ],
+   "cap16384": [
+    "gpt-61-terra",
+    "gemini-38-flash",
+    "gemini-helium",
+    "muse-ember-11",
+    "nemotron-35-super",
+    "gpt-6-luna",
+    "qwen4-35b",
+    "hy4-flash",
+    "mistral-5-flash",
+    "deepseek-v41-flash-1214"
+   ]
+  },
+  "holds": false
+ },
+ "R1_beside_1024_16384_8_tools": {
+  "caps": [
+   "cap1024",
+   "cap16384"
+  ],
+  "menu": 8,
+  "left_out": [
+   "minimax-m31-flash"
+  ],
+  "pairs": 45,
+  "reversed": [],
+  "order_changed_pairs": 5,
+  "model_in_every_reversal": [],
+  "order": {
+   "cap1024": [
+    "gpt-61-terra",
+    "gemini-helium",
+    "gemini-38-flash",
+    "gpt-6-luna",
+    "nemotron-35-super",
+    "qwen4-35b",
+    "muse-ember-11",
+    "mistral-5-flash",
+    "hy4-flash",
+    "deepseek-v41-flash-1214"
+   ],
+   "cap16384": [
+    "gpt-61-terra",
+    "gemini-38-flash",
+    "gemini-helium",
+    "muse-ember-11",
+    "nemotron-35-super",
+    "gpt-6-luna",
+    "qwen4-35b",
+    "hy4-flash",
+    "mistral-5-flash",
+    "deepseek-v41-flash-1214"
+   ]
+  },
+  "holds": false
+ },
+ "R2_cap_by_menu": {
+  "average": {
+   "estimate": 17.55,
+   "ci95": [
+    14.84,
+    20.45
+   ]
+  },
+  "models": {
+   "deepseek-v41-flash-1214": {
+    "estimate": 4.17,
+    "ci95": [
+     -4.86,
+     12.5
+    ]
+   },
+   "mistral-5-flash": {
+    "estimate": -2.08,
+    "ci95": [
+     -11.11,
+     7.64
+    ]
+   },
+   "qwen4-35b": {
+    "estimate": 0.0,
+    "ci95": [
+     -7.64,
+     6.94
+    ]
+   },
+   "hy4-flash": {
+    "estimate": 34.03,
+    "ci95": [
+     22.22,
+     46.53
+    ]
+   },
+   "muse-ember-11": {
+    "estimate": 81.94,
+    "ci95": [
+     73.61,
+     89.58
+    ]
+   },
+   "minimax-m31-flash": {
+    "estimate": 4.17,
+    "ci95": [
+     0.0,
+     9.03
+    ]
+   },
+   "nemotron-35-super": {
+    "estimate": 12.5,
+    "ci95": [
+     2.08,
+     23.61
+    ]
+   },
+   "gpt-61-terra": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "gemini-helium": {
+    "estimate": 19.44,
+    "ci95": [
+     9.72,
+     30.56
+    ]
+   },
+   "gemini-38-flash": {
+    "estimate": 39.58,
+    "ci95": [
+     29.17,
+     50.0
+    ]
+   },
+   "gpt-6-luna": {
+    "estimate": -0.69,
+    "ci95": [
+     -8.33,
+     7.64
+    ]
+   }
+  },
+  "holds": true
+ },
+ "R3_lengths": {
+  "first_response": {
+   "average_ratio": {
+    "estimate": 1.87,
+    "ci95": [
+     1.76,
+     1.98
+    ]
+   },
+   "holds": true,
+   "models_above_one": 10,
+   "models_below_one": 0,
+   "models": {
+    "deepseek-v41-flash-1214": {
+     "estimate": 2.61,
+     "ci95": [
+      2.27,
+      3.02
+     ],
+     "median_8": 225.5,
+     "median_128": 522.5
+    },
+    "mistral-5-flash": {
+     "estimate": 1.32,
+     "ci95": [
+      1.21,
+      1.46
+     ],
+     "median_8": 210.0,
+     "median_128": 266.0
+    },
+    "qwen4-35b": {
+     "estimate": 1.81,
+     "ci95": [
+      1.54,
+      2.12
+     ],
+     "median_8": 154.0,
+     "median_128": 315.5
+    },
+    "hy4-flash": {
+     "estimate": 4.0,
+     "ci95": [
+      3.23,
+      4.92
+     ],
+     "median_8": 279.0,
+     "median_128": 917.0
+    },
+    "muse-ember-11": {
+     "estimate": 4.31,
+     "ci95": [
+      3.82,
+      4.78
+     ],
+     "median_8": 866.0,
+     "median_128": 3788.0
+    },
+    "minimax-m31-flash": {
+     "estimate": 0.98,
+     "ci95": [
+      0.95,
+      1.0
+     ],
+     "median_8": 133.0,
+     "median_128": 132.5
+    },
+    "nemotron-35-super": {
+     "estimate": 1.46,
+     "ci95": [
+      1.18,
+      1.82
+     ],
+     "median_8": 647.0,
+     "median_128": 644.0
+    },
+    "gpt-61-terra": {
+     "estimate": 1.09,
+     "ci95": [
+      1.02,
+      1.17
+     ],
+     "median_8": 124.0,
+     "median_128": 127.0
+    },
+    "gemini-helium": {
+     "estimate": 1.53,
+     "ci95": [
+      1.28,
+      1.87
+     ],
+     "median_8": 670.0,
+     "median_128": 761.5
+    },
+    "gemini-38-flash": {
+     "estimate": 2.26,
+     "ci95": [
+      1.89,
+      2.73
+     ],
+     "median_8": 578.0,
+     "median_128": 856.5
+    },
+    "gpt-6-luna": {
+     "estimate": 1.65,
+     "ci95": [
+      1.45,
+      1.9
+     ],
+     "median_8": 131.5,
+     "median_128": 193.0
+    }
+   }
+  },
+  "longest_response": {
+   "average_ratio": {
+    "estimate": 1.74,
+    "ci95": [
+     1.64,
+     1.84
+    ]
+   },
+   "holds": true,
+   "models_above_one": 10,
+   "models_below_one": 0,
+   "models": {
+    "deepseek-v41-flash-1214": {
+     "estimate": 2.3,
+     "ci95": [
+      2.03,
+      2.61
+     ],
+     "median_8": 271.0,
+     "median_128": 522.5
+    },
+    "mistral-5-flash": {
+     "estimate": 1.2,
+     "ci95": [
+      1.11,
+      1.29
+     ],
+     "median_8": 227.5,
+     "median_128": 270.0
+    },
+    "qwen4-35b": {
+     "estimate": 1.63,
+     "ci95": [
+      1.43,
+      1.85
+     ],
+     "median_8": 161.0,
+     "median_128": 316.5
+    },
+    "hy4-flash": {
+     "estimate": 3.55,
+     "ci95": [
+      2.92,
+      4.31
+     ],
+     "median_8": 302.5,
+     "median_128": 1041.0
+    },
+    "muse-ember-11": {
+     "estimate": 4.16,
+     "ci95": [
+      3.69,
+      4.63
+     ],
+     "median_8": 901.5,
+     "median_128": 3788.0
+    },
+    "minimax-m31-flash": {
+     "estimate": 0.97,
+     "ci95": [
+      0.92,
+      1.01
+     ],
+     "median_8": 290.0,
+     "median_128": 273.5
+    },
+    "nemotron-35-super": {
+     "estimate": 1.48,
+     "ci95": [
+      1.22,
+      1.83
+     ],
+     "median_8": 682.0,
+     "median_128": 670.5
+    },
+    "gpt-61-terra": {
+     "estimate": 1.07,
+     "ci95": [
+      1.01,
+      1.13
+     ],
+     "median_8": 124.0,
+     "median_128": 127.0
+    },
+    "gemini-helium": {
+     "estimate": 1.52,
+     "ci95": [
+      1.27,
+      1.86
+     ],
+     "median_8": 671.0,
+     "median_128": 761.5
+    },
+    "gemini-38-flash": {
+     "estimate": 2.04,
+     "ci95": [
+      1.71,
+      2.44
+     ],
+     "median_8": 618.0,
+     "median_128": 985.5
+    },
+    "gpt-6-luna": {
+     "estimate": 1.39,
+     "ci95": [
+      1.28,
+      1.52
+     ],
+     "median_8": 139.0,
+     "median_128": 201.5
+    }
+   }
+  }
+ },
+ "R4_curve": {
+  "mean_absolute_error_128": 3.38,
+  "trusted": true,
+  "mean_absolute_error_8": 1.23,
+  "checks": [
+   {
+    "model": "deepseek-v41-flash-1214",
+    "cap": 1024,
+    "menu": 8,
+    "real": 79.17,
+    "one_run": 79.86,
+    "difference": {
+     "estimate": 0.69,
+     "ci95": [
+      -4.86,
+      6.25
+     ]
+    }
+   },
+   {
+    "model": "deepseek-v41-flash-1214",
+    "cap": 1024,
+    "menu": 128,
+    "real": 76.39,
+    "one_run": 73.61,
+    "difference": {
+     "estimate": -2.78,
+     "ci95": [
+      -9.72,
+      3.47
+     ]
+    }
+   },
+   {
+    "model": "deepseek-v41-flash-1214",
+    "cap": 4096,
+    "menu": 8,
+    "real": 80.56,
+    "one_run": 79.86,
+    "difference": {
+     "estimate": -0.69,
+     "ci95": [
+      -4.86,
+      3.47
+     ]
+    }
+   },
+   {
+    "model": "deepseek-v41-flash-1214",
+    "cap": 4096,
+    "menu": 128,
+    "real": 80.56,
+    "one_run": 81.25,
+    "difference": {
+     "estimate": 0.69,
+     "ci95": [
+      -2.78,
+      4.17
+     ]
+    }
+   },
+   {
+    "model": "mistral-5-flash",
+    "cap": 1024,
+    "menu": 8,
+    "real": 82.64,
+    "one_run": 84.72,
+    "difference": {
+     "estimate": 2.08,
+     "ci95": [
+      -4.17,
+      8.33
+     ]
+    }
+   },
+   {
+    "model": "mistral-5-flash",
+    "cap": 1024,
+    "menu": 128,
+    "real": 81.94,
+    "one_run": 81.25,
+    "difference": {
+     "estimate": -0.69,
+     "ci95": [
+      -6.25,
+      4.86
+     ]
+    }
+   },
+   {
+    "model": "mistral-5-flash",
+    "cap": 4096,
+    "menu": 8,
+    "real": 81.25,
+    "one_run": 84.72,
+    "difference": {
+     "estimate": 3.47,
+     "ci95": [
+      -0.69,
+      8.33
+     ]
+    }
+   },
+   {
+    "model": "mistral-5-flash",
+    "cap": 4096,
+    "menu": 128,
+    "real": 85.42,
+    "one_run": 81.94,
+    "difference": {
+     "estimate": -3.47,
+     "ci95": [
+      -9.72,
+      1.39
+     ]
+    }
+   },
+   {
+    "model": "qwen4-35b",
+    "cap": 1024,
+    "menu": 8,
+    "real": 87.5,
+    "one_run": 88.89,
+    "difference": {
+     "estimate": 1.39,
+     "ci95": [
+      -1.39,
+      4.86
+     ]
+    }
+   },
+   {
+    "model": "qwen4-35b",
+    "cap": 1024,
+    "menu": 128,
+    "real": 88.19,
+    "one_run": 89.58,
+    "difference": {
+     "estimate": 1.39,
+     "ci95": [
+      -4.17,
+      6.94
+     ]
+    }
+   },
+   {
+    "model": "qwen4-35b",
+    "cap": 4096,
+    "menu": 8,
+    "real": 88.89,
+    "one_run": 88.89,
+    "difference": {
+     "estimate": 0.0,
+     "ci95": [
+      -2.08,
+      2.08
+     ]
+    }
+   },
+   {
+    "model": "qwen4-35b",
+    "cap": 4096,
+    "menu": 128,
+    "real": 88.19,
+    "one_run": 89.58,
+    "difference": {
+     "estimate": 1.39,
+     "ci95": [
+      -2.78,
+      6.25
+     ]
+    }
+   },
+   {
+    "model": "hy4-flash",
+    "cap": 1024,
+    "menu": 8,
+    "real": 82.64,
+    "one_run": 81.94,
+    "difference": {
+     "estimate": -0.69,
+     "ci95": [
+      -4.86,
+      2.78
+     ]
+    }
+   },
+   {
+    "model": "hy4-flash",
+    "cap": 1024,
+    "menu": 128,
+    "real": 42.36,
+    "one_run": 43.06,
+    "difference": {
+     "estimate": 0.69,
+     "ci95": [
+      -8.33,
+      9.72
+     ]
+    }
+   },
+   {
+    "model": "hy4-flash",
+    "cap": 4096,
+    "menu": 8,
+    "real": 86.11,
+    "one_run": 86.81,
+    "difference": {
+     "estimate": 0.69,
+     "ci95": [
+      -3.47,
+      4.86
+     ]
+    }
+   },
+   {
+    "model": "hy4-flash",
+    "cap": 4096,
+    "menu": 128,
+    "real": 79.86,
+    "one_run": 76.39,
+    "difference": {
+     "estimate": -3.47,
+     "ci95": [
+      -9.03,
+      2.08
+     ]
+    }
+   },
+   {
+    "model": "muse-ember-11",
+    "cap": 1024,
+    "menu": 8,
+    "real": 86.81,
+    "one_run": 80.56,
+    "difference": {
+     "estimate": -6.25,
+     "ci95": [
+      -13.19,
+      0.0
+     ]
+    }
+   },
+   {
+    "model": "muse-ember-11",
+    "cap": 1024,
+    "menu": 128,
+    "real": 5.56,
+    "one_run": 5.56,
+    "difference": {
+     "estimate": 0.0,
+     "ci95": [
+      -2.08,
+      2.08
+     ]
+    }
+   },
+   {
+    "model": "muse-ember-11",
+    "cap": 4096,
+    "menu": 8,
+    "real": 95.14,
+    "one_run": 95.14,
+    "difference": {
+     "estimate": 0.0,
+     "ci95": [
+      -2.78,
+      2.78
+     ]
+    }
+   },
+   {
+    "model": "muse-ember-11",
+    "cap": 4096,
+    "menu": 128,
+    "real": 47.92,
+    "one_run": 57.64,
+    "difference": {
+     "estimate": 9.72,
+     "ci95": [
+      4.86,
+      15.28
+     ]
+    }
+   },
+   {
+    "model": "minimax-m31-flash",
+    "cap": 1024,
+    "menu": 8,
+    "real": 27.78,
+    "one_run": 26.39,
+    "difference": {
+     "estimate": -1.39,
+     "ci95": [
+      -4.86,
+      2.08
+     ]
+    }
+   },
+   {
+    "model": "minimax-m31-flash",
+    "cap": 1024,
+    "menu": 128,
+    "real": 26.39,
+    "one_run": 29.17,
+    "difference": {
+     "estimate": 2.78,
+     "ci95": [
+      0.0,
+      6.25
+     ]
+    }
+   },
+   {
+    "model": "minimax-m31-flash",
+    "cap": 4096,
+    "menu": 8,
+    "real": 27.08,
+    "one_run": 26.39,
+    "difference": {
+     "estimate": -0.69,
+     "ci95": [
+      -3.47,
+      2.08
+     ]
+    }
+   },
+   {
+    "model": "minimax-m31-flash",
+    "cap": 4096,
+    "menu": 128,
+    "real": 27.78,
+    "one_run": 29.17,
+    "difference": {
+     "estimate": 1.39,
+     "ci95": [
+      -2.08,
+      4.86
+     ]
+    }
+   },
+   {
+    "model": "nemotron-35-super",
+    "cap": 1024,
+    "menu": 8,
+    "real": 88.19,
+    "one_run": 91.67,
+    "difference": {
+     "estimate": 3.47,
+     "ci95": [
+      -0.69,
+      8.33
+     ]
+    }
+   },
+   {
+    "model": "nemotron-35-super",
+    "cap": 1024,
+    "menu": 128,
+    "real": 71.53,
+    "one_run": 65.28,
+    "difference": {
+     "estimate": -6.25,
+     "ci95": [
+      -13.89,
+      0.69
+     ]
+    }
+   },
+   {
+    "model": "nemotron-35-super",
+    "cap": 4096,
+    "menu": 8,
+    "real": 91.67,
+    "one_run": 93.06,
+    "difference": {
+     "estimate": 1.39,
+     "ci95": [
+      -1.39,
+      4.86
+     ]
+    }
+   },
+   {
+    "model": "nemotron-35-super",
+    "cap": 4096,
+    "menu": 128,
+    "real": 79.17,
+    "one_run": 75.69,
+    "difference": {
+     "estimate": -3.47,
+     "ci95": [
+      -10.42,
+      4.17
+     ]
+    }
+   },
+   {
+    "model": "gpt-61-terra",
+    "cap": 1024,
+    "menu": 8,
+    "real": 98.61,
+    "one_run": 98.61,
+    "difference": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   {
+    "model": "gpt-61-terra",
+    "cap": 1024,
+    "menu": 128,
+    "real": 98.61,
+    "one_run": 98.61,
+    "difference": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   {
+    "model": "gpt-61-terra",
+    "cap": 4096,
+    "menu": 8,
+    "real": 98.61,
+    "one_run": 98.61,
+    "difference": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   {
+    "model": "gpt-61-terra",
+    "cap": 4096,
+    "menu": 128,
+    "real": 95.83,
+    "one_run": 98.61,
+    "difference": {
+     "estimate": 2.78,
+     "ci95": [
+      0.0,
+      6.94
+     ]
+    }
+   },
+   {
+    "model": "gemini-helium",
+    "cap": 1024,
+    "menu": 8,
+    "real": 97.22,
+    "one_run": 97.22,
+    "difference": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   {
+    "model": "gemini-helium",
+    "cap": 1024,
+    "menu": 128,
+    "real": 77.78,
+    "one_run": 69.44,
+    "difference": {
+     "estimate": -8.33,
+     "ci95": [
+      -15.28,
+      -1.39
+     ]
+    }
+   },
+   {
+    "model": "gemini-helium",
+    "cap": 4096,
+    "menu": 8,
+    "real": 97.22,
+    "one_run": 97.22,
+    "difference": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   {
+    "model": "gemini-helium",
+    "cap": 4096,
+    "menu": 128,
+    "real": 88.89,
+    "one_run": 83.33,
+    "difference": {
+     "estimate": -5.56,
+     "ci95": [
+      -11.11,
+      -1.39
+     ]
+    }
+   },
+   {
+    "model": "gemini-38-flash",
+    "cap": 1024,
+    "menu": 8,
+    "real": 95.83,
+    "one_run": 93.06,
+    "difference": {
+     "estimate": -2.78,
+     "ci95": [
+      -5.56,
+      -0.69
+     ]
+    }
+   },
+   {
+    "model": "gemini-38-flash",
+    "cap": 1024,
+    "menu": 128,
+    "real": 56.25,
+    "one_run": 51.39,
+    "difference": {
+     "estimate": -4.86,
+     "ci95": [
+      -11.81,
+      2.08
+     ]
+    }
+   },
+   {
+    "model": "gemini-38-flash",
+    "cap": 4096,
+    "menu": 8,
+    "real": 98.61,
+    "one_run": 97.92,
+    "difference": {
+     "estimate": -0.69,
+     "ci95": [
+      -2.08,
+      0.0
+     ]
+    }
+   },
+   {
+    "model": "gemini-38-flash",
+    "cap": 4096,
+    "menu": 128,
+    "real": 98.61,
+    "one_run": 88.19,
+    "difference": {
+     "estimate": -10.42,
+     "ci95": [
+      -15.97,
+      -5.56
+     ]
+    }
+   },
+   {
+    "model": "gpt-6-luna",
+    "cap": 1024,
+    "menu": 8,
+    "real": 93.06,
+    "one_run": 92.36,
+    "difference": {
+     "estimate": -0.69,
+     "ci95": [
+      -5.56,
+      3.47
+     ]
+    }
+   },
+   {
+    "model": "gpt-6-luna",
+    "cap": 1024,
+    "menu": 128,
+    "real": 90.97,
+    "one_run": 89.58,
+    "difference": {
+     "estimate": -1.39,
+     "ci95": [
+      -6.94,
+      4.86
+     ]
+    }
+   },
+   {
+    "model": "gpt-6-luna",
+    "cap": 4096,
+    "menu": 8,
+    "real": 92.36,
+    "one_run": 92.36,
+    "difference": {
+     "estimate": 0.0,
+     "ci95": [
+      -2.78,
+      2.78
+     ]
+    }
+   },
+   {
+    "model": "gpt-6-luna",
+    "cap": 4096,
+    "menu": 128,
+    "real": 92.36,
+    "one_run": 89.58,
+    "difference": {
+     "estimate": -2.78,
+     "ci95": [
+      -6.25,
+      0.69
+     ]
+    }
+   }
+  ],
+  "curves": {
+   "deepseek-v41-flash-1214": {
+    "8": [
+     {
+      "cap": 512,
+      "estimate": 79.86,
+      "ci95": [
+       68.75,
+       89.58
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 79.86,
+      "ci95": [
+       68.75,
+       89.58
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 79.86,
+      "ci95": [
+       68.75,
+       89.58
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 79.86,
+      "ci95": [
+       68.75,
+       89.58
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 79.86,
+      "ci95": [
+       68.75,
+       89.58
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 79.86,
+      "ci95": [
+       68.75,
+       89.58
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 79.86,
+      "ci95": [
+       68.75,
+       89.58
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 79.86,
+      "ci95": [
+       68.75,
+       89.58
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 79.86,
+      "ci95": [
+       68.75,
+       89.58
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 79.86,
+      "ci95": [
+       68.75,
+       89.58
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 79.86,
+      "ci95": [
+       68.75,
+       89.58
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 79.86,
+      "ci95": [
+       68.75,
+       89.58
+      ]
+     }
+    ],
+    "128": [
+     {
+      "cap": 512,
+      "estimate": 42.36,
+      "ci95": [
+       31.25,
+       54.17
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 67.36,
+      "ci95": [
+       55.56,
+       78.47
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 73.61,
+      "ci95": [
+       61.11,
+       85.42
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 75.0,
+      "ci95": [
+       62.5,
+       86.11
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 75.69,
+      "ci95": [
+       63.89,
+       86.81
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 79.86,
+      "ci95": [
+       68.06,
+       90.28
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 81.25,
+      "ci95": [
+       69.44,
+       91.67
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 81.25,
+      "ci95": [
+       69.44,
+       91.67
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 81.25,
+      "ci95": [
+       69.44,
+       91.67
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 81.25,
+      "ci95": [
+       69.44,
+       91.67
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 81.25,
+      "ci95": [
+       69.44,
+       91.67
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 81.25,
+      "ci95": [
+       69.44,
+       91.67
+      ]
+     }
+    ]
+   },
+   "mistral-5-flash": {
+    "8": [
+     {
+      "cap": 512,
+      "estimate": 81.25,
+      "ci95": [
+       70.14,
+       90.97
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 84.03,
+      "ci95": [
+       72.92,
+       93.06
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 84.72,
+      "ci95": [
+       74.31,
+       93.75
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 84.72,
+      "ci95": [
+       74.31,
+       93.75
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 84.72,
+      "ci95": [
+       74.31,
+       93.75
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 84.72,
+      "ci95": [
+       74.31,
+       93.75
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 84.72,
+      "ci95": [
+       74.31,
+       93.75
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 84.72,
+      "ci95": [
+       74.31,
+       93.75
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 84.72,
+      "ci95": [
+       74.31,
+       93.75
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 84.72,
+      "ci95": [
+       74.31,
+       93.75
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 84.72,
+      "ci95": [
+       74.31,
+       93.75
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 84.72,
+      "ci95": [
+       74.31,
+       93.75
+      ]
+     }
+    ],
+    "128": [
+     {
+      "cap": 512,
+      "estimate": 79.86,
+      "ci95": [
+       68.06,
+       90.28
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 80.56,
+      "ci95": [
+       68.75,
+       90.97
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 81.25,
+      "ci95": [
+       70.14,
+       90.97
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 81.25,
+      "ci95": [
+       70.14,
+       90.97
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 81.25,
+      "ci95": [
+       70.14,
+       90.97
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 81.25,
+      "ci95": [
+       70.14,
+       90.97
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 81.94,
+      "ci95": [
+       70.83,
+       91.67
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 81.94,
+      "ci95": [
+       70.83,
+       91.67
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 81.94,
+      "ci95": [
+       70.83,
+       91.67
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 81.94,
+      "ci95": [
+       70.83,
+       91.67
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 81.94,
+      "ci95": [
+       70.83,
+       91.67
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 81.94,
+      "ci95": [
+       70.83,
+       91.67
+      ]
+     }
+    ]
+   },
+   "qwen4-35b": {
+    "8": [
+     {
+      "cap": 512,
+      "estimate": 82.64,
+      "ci95": [
+       71.53,
+       92.36
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 86.81,
+      "ci95": [
+       76.39,
+       95.14
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 88.89,
+      "ci95": [
+       78.47,
+       97.22
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 88.89,
+      "ci95": [
+       78.47,
+       97.22
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 88.89,
+      "ci95": [
+       78.47,
+       97.22
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 88.89,
+      "ci95": [
+       78.47,
+       97.22
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 88.89,
+      "ci95": [
+       78.47,
+       97.22
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 88.89,
+      "ci95": [
+       78.47,
+       97.22
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 88.89,
+      "ci95": [
+       78.47,
+       97.22
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 88.89,
+      "ci95": [
+       78.47,
+       97.22
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 88.89,
+      "ci95": [
+       78.47,
+       97.22
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 88.89,
+      "ci95": [
+       78.47,
+       97.22
+      ]
+     }
+    ],
+    "128": [
+     {
+      "cap": 512,
+      "estimate": 84.72,
+      "ci95": [
+       75.0,
+       93.06
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 89.58,
+      "ci95": [
+       80.56,
+       97.22
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 89.58,
+      "ci95": [
+       80.56,
+       97.22
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 89.58,
+      "ci95": [
+       80.56,
+       97.22
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 89.58,
+      "ci95": [
+       80.56,
+       97.22
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 89.58,
+      "ci95": [
+       80.56,
+       97.22
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 89.58,
+      "ci95": [
+       80.56,
+       97.22
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 89.58,
+      "ci95": [
+       80.56,
+       97.22
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 89.58,
+      "ci95": [
+       80.56,
+       97.22
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 89.58,
+      "ci95": [
+       80.56,
+       97.22
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 89.58,
+      "ci95": [
+       80.56,
+       97.22
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 89.58,
+      "ci95": [
+       80.56,
+       97.22
+      ]
+     }
+    ]
+   },
+   "hy4-flash": {
+    "8": [
+     {
+      "cap": 512,
+      "estimate": 75.0,
+      "ci95": [
+       63.89,
+       85.42
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 80.56,
+      "ci95": [
+       69.44,
+       90.97
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 81.94,
+      "ci95": [
+       70.83,
+       91.67
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 84.72,
+      "ci95": [
+       74.31,
+       93.75
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 85.42,
+      "ci95": [
+       75.0,
+       94.44
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 86.81,
+      "ci95": [
+       77.78,
+       94.44
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 86.81,
+      "ci95": [
+       77.78,
+       94.44
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 86.81,
+      "ci95": [
+       77.78,
+       94.44
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 86.81,
+      "ci95": [
+       77.78,
+       94.44
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 86.81,
+      "ci95": [
+       77.78,
+       94.44
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 86.81,
+      "ci95": [
+       77.78,
+       94.44
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 86.81,
+      "ci95": [
+       77.78,
+       94.44
+      ]
+     }
+    ],
+    "128": [
+     {
+      "cap": 512,
+      "estimate": 18.75,
+      "ci95": [
+       11.11,
+       27.08
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 37.5,
+      "ci95": [
+       27.08,
+       48.61
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 43.06,
+      "ci95": [
+       32.64,
+       53.47
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 52.78,
+      "ci95": [
+       42.36,
+       63.19
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 60.42,
+      "ci95": [
+       50.69,
+       70.14
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 70.83,
+      "ci95": [
+       61.11,
+       79.86
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 76.39,
+      "ci95": [
+       67.36,
+       84.72
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 80.56,
+      "ci95": [
+       70.83,
+       88.89
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 80.56,
+      "ci95": [
+       70.83,
+       88.89
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 80.56,
+      "ci95": [
+       70.83,
+       88.89
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 80.56,
+      "ci95": [
+       70.83,
+       88.89
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 80.56,
+      "ci95": [
+       70.83,
+       88.89
+      ]
+     }
+    ]
+   },
+   "muse-ember-11": {
+    "8": [
+     {
+      "cap": 512,
+      "estimate": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 24.31,
+      "ci95": [
+       13.18,
+       37.5
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 80.56,
+      "ci95": [
+       70.14,
+       89.58
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 93.75,
+      "ci95": [
+       88.89,
+       97.92
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 94.44,
+      "ci95": [
+       89.58,
+       98.61
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 95.14,
+      "ci95": [
+       90.28,
+       98.61
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 95.14,
+      "ci95": [
+       90.28,
+       98.61
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 95.14,
+      "ci95": [
+       90.28,
+       98.61
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 95.14,
+      "ci95": [
+       90.28,
+       98.61
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 95.14,
+      "ci95": [
+       90.28,
+       98.61
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 95.14,
+      "ci95": [
+       90.28,
+       98.61
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 95.14,
+      "ci95": [
+       90.28,
+       98.61
+      ]
+     }
+    ],
+    "128": [
+     {
+      "cap": 512,
+      "estimate": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 3.47,
+      "ci95": [
+       0.0,
+       8.33
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 5.56,
+      "ci95": [
+       0.69,
+       11.81
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 5.56,
+      "ci95": [
+       0.69,
+       11.81
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 5.56,
+      "ci95": [
+       0.69,
+       11.81
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 6.25,
+      "ci95": [
+       1.39,
+       12.5
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 57.64,
+      "ci95": [
+       45.14,
+       70.14
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 95.83,
+      "ci95": [
+       91.67,
+       99.31
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 95.83,
+      "ci95": [
+       91.67,
+       99.31
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 95.83,
+      "ci95": [
+       91.67,
+       99.31
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 95.83,
+      "ci95": [
+       91.67,
+       99.31
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 95.83,
+      "ci95": [
+       91.67,
+       99.31
+      ]
+     }
+    ]
+   },
+   "minimax-m31-flash": {
+    "8": [
+     {
+      "cap": 512,
+      "estimate": 25.69,
+      "ci95": [
+       18.06,
+       33.33
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 25.69,
+      "ci95": [
+       18.06,
+       33.33
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 26.39,
+      "ci95": [
+       18.75,
+       34.03
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 26.39,
+      "ci95": [
+       18.75,
+       34.03
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 26.39,
+      "ci95": [
+       18.75,
+       34.03
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 26.39,
+      "ci95": [
+       18.75,
+       34.03
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 26.39,
+      "ci95": [
+       18.75,
+       34.03
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 26.39,
+      "ci95": [
+       18.75,
+       34.03
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 26.39,
+      "ci95": [
+       18.75,
+       34.03
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 26.39,
+      "ci95": [
+       18.75,
+       34.03
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 26.39,
+      "ci95": [
+       18.75,
+       34.03
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 26.39,
+      "ci95": [
+       18.75,
+       34.03
+      ]
+     }
+    ],
+    "128": [
+     {
+      "cap": 512,
+      "estimate": 29.17,
+      "ci95": [
+       20.83,
+       37.5
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 29.17,
+      "ci95": [
+       20.83,
+       37.5
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 29.17,
+      "ci95": [
+       20.83,
+       37.5
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 29.17,
+      "ci95": [
+       20.83,
+       37.5
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 29.17,
+      "ci95": [
+       20.83,
+       37.5
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 29.17,
+      "ci95": [
+       20.83,
+       37.5
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 29.17,
+      "ci95": [
+       20.83,
+       37.5
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 29.17,
+      "ci95": [
+       20.83,
+       37.5
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 29.17,
+      "ci95": [
+       20.83,
+       37.5
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 29.17,
+      "ci95": [
+       20.83,
+       37.5
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 29.17,
+      "ci95": [
+       20.83,
+       37.5
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 29.17,
+      "ci95": [
+       20.83,
+       37.5
+      ]
+     }
+    ]
+   },
+   "nemotron-35-super": {
+    "8": [
+     {
+      "cap": 512,
+      "estimate": 14.58,
+      "ci95": [
+       8.33,
+       22.22
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 61.81,
+      "ci95": [
+       49.31,
+       73.61
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 91.67,
+      "ci95": [
+       84.03,
+       97.22
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 93.06,
+      "ci95": [
+       85.42,
+       98.61
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 93.06,
+      "ci95": [
+       85.42,
+       98.61
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 93.06,
+      "ci95": [
+       85.42,
+       98.61
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 93.06,
+      "ci95": [
+       85.42,
+       98.61
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 93.06,
+      "ci95": [
+       85.42,
+       98.61
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 93.06,
+      "ci95": [
+       85.42,
+       98.61
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 93.06,
+      "ci95": [
+       85.42,
+       98.61
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 93.06,
+      "ci95": [
+       85.42,
+       98.61
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 93.06,
+      "ci95": [
+       85.42,
+       98.61
+      ]
+     }
+    ],
+    "128": [
+     {
+      "cap": 512,
+      "estimate": 13.19,
+      "ci95": [
+       6.25,
+       20.83
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 56.94,
+      "ci95": [
+       44.44,
+       69.44
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 65.28,
+      "ci95": [
+       52.78,
+       77.08
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 68.75,
+      "ci95": [
+       56.94,
+       79.86
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 70.83,
+      "ci95": [
+       59.72,
+       81.25
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 74.31,
+      "ci95": [
+       63.89,
+       84.03
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 75.69,
+      "ci95": [
+       65.97,
+       84.72
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 77.08,
+      "ci95": [
+       67.36,
+       86.11
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 84.72,
+      "ci95": [
+       75.0,
+       93.06
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 88.89,
+      "ci95": [
+       79.86,
+       96.53
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 88.89,
+      "ci95": [
+       79.86,
+       96.53
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 88.89,
+      "ci95": [
+       79.86,
+       96.53
+      ]
+     }
+    ]
+   },
+   "gpt-61-terra": {
+    "8": [
+     {
+      "cap": 512,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     }
+    ],
+    "128": [
+     {
+      "cap": 512,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 98.61,
+      "ci95": [
+       95.83,
+       100.0
+      ]
+     }
+    ]
+   },
+   "gemini-helium": {
+    "8": [
+     {
+      "cap": 512,
+      "estimate": 13.89,
+      "ci95": [
+       4.17,
+       25.0
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 86.11,
+      "ci95": [
+       75.0,
+       95.83
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     }
+    ],
+    "128": [
+     {
+      "cap": 512,
+      "estimate": 4.17,
+      "ci95": [
+       0.0,
+       8.33
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 51.39,
+      "ci95": [
+       38.89,
+       63.89
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 69.44,
+      "ci95": [
+       56.94,
+       81.94
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 81.94,
+      "ci95": [
+       70.83,
+       91.67
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 81.94,
+      "ci95": [
+       70.83,
+       91.67
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 81.94,
+      "ci95": [
+       70.83,
+       91.67
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 83.33,
+      "ci95": [
+       72.22,
+       93.06
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 97.22,
+      "ci95": [
+       91.67,
+       100.0
+      ]
+     }
+    ]
+   },
+   "gemini-38-flash": {
+    "8": [
+     {
+      "cap": 512,
+      "estimate": 27.78,
+      "ci95": [
+       18.75,
+       37.5
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 87.5,
+      "ci95": [
+       77.78,
+       95.83
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 93.06,
+      "ci95": [
+       86.11,
+       98.61
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 95.83,
+      "ci95": [
+       90.97,
+       99.31
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 97.22,
+      "ci95": [
+       92.36,
+       100.0
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 97.92,
+      "ci95": [
+       93.75,
+       100.0
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 97.92,
+      "ci95": [
+       93.75,
+       100.0
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 97.92,
+      "ci95": [
+       93.75,
+       100.0
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 97.92,
+      "ci95": [
+       93.75,
+       100.0
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 97.92,
+      "ci95": [
+       93.75,
+       100.0
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 97.92,
+      "ci95": [
+       93.75,
+       100.0
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 97.92,
+      "ci95": [
+       93.75,
+       100.0
+      ]
+     }
+    ],
+    "128": [
+     {
+      "cap": 512,
+      "estimate": 2.78,
+      "ci95": [
+       0.0,
+       6.94
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 36.11,
+      "ci95": [
+       26.39,
+       46.53
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 51.39,
+      "ci95": [
+       39.58,
+       63.19
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 65.28,
+      "ci95": [
+       54.17,
+       75.69
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 72.22,
+      "ci95": [
+       61.81,
+       81.94
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 83.33,
+      "ci95": [
+       75.69,
+       90.28
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 88.19,
+      "ci95": [
+       81.93,
+       93.75
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 95.14,
+      "ci95": [
+       90.28,
+       98.61
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 95.83,
+      "ci95": [
+       90.97,
+       99.31
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 97.92,
+      "ci95": [
+       93.75,
+       100.0
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 97.92,
+      "ci95": [
+       93.75,
+       100.0
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 97.92,
+      "ci95": [
+       93.75,
+       100.0
+      ]
+     }
+    ]
+   },
+   "gpt-6-luna": {
+    "8": [
+     {
+      "cap": 512,
+      "estimate": 92.36,
+      "ci95": [
+       84.72,
+       98.61
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 92.36,
+      "ci95": [
+       84.72,
+       98.61
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 92.36,
+      "ci95": [
+       84.72,
+       98.61
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 92.36,
+      "ci95": [
+       84.72,
+       98.61
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 92.36,
+      "ci95": [
+       84.72,
+       98.61
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 92.36,
+      "ci95": [
+       84.72,
+       98.61
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 92.36,
+      "ci95": [
+       84.72,
+       98.61
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 92.36,
+      "ci95": [
+       84.72,
+       98.61
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 92.36,
+      "ci95": [
+       84.72,
+       98.61
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 92.36,
+      "ci95": [
+       84.72,
+       98.61
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 92.36,
+      "ci95": [
+       84.72,
+       98.61
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 92.36,
+      "ci95": [
+       84.72,
+       98.61
+      ]
+     }
+    ],
+    "128": [
+     {
+      "cap": 512,
+      "estimate": 88.89,
+      "ci95": [
+       81.25,
+       95.14
+      ]
+     },
+     {
+      "cap": 768,
+      "estimate": 89.58,
+      "ci95": [
+       81.94,
+       95.83
+      ]
+     },
+     {
+      "cap": 1024,
+      "estimate": 89.58,
+      "ci95": [
+       81.94,
+       95.83
+      ]
+     },
+     {
+      "cap": 1536,
+      "estimate": 89.58,
+      "ci95": [
+       81.94,
+       95.83
+      ]
+     },
+     {
+      "cap": 2048,
+      "estimate": 89.58,
+      "ci95": [
+       81.94,
+       95.83
+      ]
+     },
+     {
+      "cap": 3000,
+      "estimate": 89.58,
+      "ci95": [
+       81.94,
+       95.83
+      ]
+     },
+     {
+      "cap": 4096,
+      "estimate": 89.58,
+      "ci95": [
+       81.94,
+       95.83
+      ]
+     },
+     {
+      "cap": 6144,
+      "estimate": 89.58,
+      "ci95": [
+       81.94,
+       95.83
+      ]
+     },
+     {
+      "cap": 8192,
+      "estimate": 89.58,
+      "ci95": [
+       81.94,
+       95.83
+      ]
+     },
+     {
+      "cap": 10000,
+      "estimate": 89.58,
+      "ci95": [
+       81.94,
+       95.83
+      ]
+     },
+     {
+      "cap": 12288,
+      "estimate": 89.58,
+      "ci95": [
+       81.94,
+       95.83
+      ]
+     },
+     {
+      "cap": 16384,
+      "estimate": 89.58,
+      "ci95": [
+       81.94,
+       95.83
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "R5_thinking_off": {
+  "128": {
+   "average_gain": {
+    "estimate": 11.28,
+    "ci95": [
+     5.56,
+     16.67
+    ]
+   },
+   "cut_off_change": -20.83,
+   "holds": true,
+   "models": {
+    "deepseek-v41-flash-1214": {
+     "gain": {
+      "estimate": 13.89,
+      "ci95": [
+       6.94,
+       20.83
+      ]
+     },
+     "off_1024": 90.28,
+     "on_1024": 76.39,
+     "on_16384": 81.25,
+     "cut_off_on": 10.42,
+     "cut_off_off": 0.0
+    },
+    "qwen4-35b": {
+     "gain": {
+      "estimate": -6.25,
+      "ci95": [
+       -15.28,
+       1.39
+      ]
+     },
+     "off_1024": 81.94,
+     "on_1024": 88.19,
+     "on_16384": 89.58,
+     "cut_off_on": 0.0,
+     "cut_off_off": 0.0
+    },
+    "hy4-flash": {
+     "gain": {
+      "estimate": 45.83,
+      "ci95": [
+       33.33,
+       57.64
+      ]
+     },
+     "off_1024": 88.19,
+     "on_1024": 42.36,
+     "on_16384": 80.56,
+     "cut_off_on": 50.69,
+     "cut_off_off": 0.0
+    },
+    "nemotron-35-super": {
+     "gain": {
+      "estimate": -8.33,
+      "ci95": [
+       -22.92,
+       5.56
+      ]
+     },
+     "off_1024": 63.19,
+     "on_1024": 71.53,
+     "on_16384": 88.89,
+     "cut_off_on": 22.22,
+     "cut_off_off": 0.0
+    }
+   }
+  },
+  "8": {
+   "average_gain": {
+    "estimate": -5.56,
+    "ci95": [
+     -11.46,
+     0.0
+    ]
+   },
+   "cut_off_change": -2.43,
+   "holds": false,
+   "models": {
+    "deepseek-v41-flash-1214": {
+     "gain": {
+      "estimate": 8.33,
+      "ci95": [
+       0.0,
+       16.67
+      ]
+     },
+     "off_1024": 87.5,
+     "on_1024": 79.17,
+     "on_16384": 79.86,
+     "cut_off_on": 0.69,
+     "cut_off_off": 0.0
+    },
+    "qwen4-35b": {
+     "gain": {
+      "estimate": -15.97,
+      "ci95": [
+       -27.08,
+       -6.25
+      ]
+     },
+     "off_1024": 71.53,
+     "on_1024": 87.5,
+     "on_16384": 88.89,
+     "cut_off_on": 0.0,
+     "cut_off_off": 0.0
+    },
+    "hy4-flash": {
+     "gain": {
+      "estimate": 5.56,
+      "ci95": [
+       -6.94,
+       17.36
+      ]
+     },
+     "off_1024": 88.19,
+     "on_1024": 82.64,
+     "on_16384": 86.81,
+     "cut_off_on": 4.17,
+     "cut_off_off": 0.0
+    },
+    "nemotron-35-super": {
+     "gain": {
+      "estimate": -20.14,
+      "ci95": [
+       -31.25,
+       -10.4
+      ]
+     },
+     "off_1024": 68.06,
+     "on_1024": 88.19,
+     "on_16384": 93.06,
+     "cut_off_on": 4.86,
+     "cut_off_off": 0.0
+    }
+   }
+  }
+ },
+ "R6_full_menu": {
+  "loss_full_menu": {
+   "estimate": 12.15,
+   "ci95": [
+    9.2,
+    15.1
+   ]
+  },
+  "loss_narrowed_menu": {
+   "estimate": 11.46,
+   "ci95": [
+    8.51,
+    14.58
+   ]
+  },
+  "difference": {
+   "estimate": 0.69,
+   "ci95": [
+    -2.43,
+    3.65
+   ]
+  },
+  "holds": true,
+  "models": {
+   "deepseek-v41-flash-1214": {
+    "score_full": {
+     "estimate": 75.69,
+     "ci95": [
+      63.19,
+      86.81
+     ]
+    },
+    "score_narrowed": {
+     "estimate": 81.25,
+     "ci95": [
+      69.44,
+      91.67
+     ]
+    },
+    "loss_full": {
+     "estimate": 6.94,
+     "ci95": [
+      2.78,
+      11.11
+     ]
+    },
+    "loss_narrowed": {
+     "estimate": 7.64,
+     "ci95": [
+      2.78,
+      13.19
+     ]
+    },
+    "over_token_budget": 23
+   },
+   "mistral-5-flash": {
+    "score_full": {
+     "estimate": 90.97,
+     "ci95": [
+      83.33,
+      97.22
+     ]
+    },
+    "score_narrowed": {
+     "estimate": 81.94,
+     "ci95": [
+      70.83,
+      91.67
+     ]
+    },
+    "loss_full": {
+     "estimate": 1.39,
+     "ci95": [
+      0.0,
+      3.47
+     ]
+    },
+    "loss_narrowed": {
+     "estimate": 0.69,
+     "ci95": [
+      0.0,
+      2.08
+     ]
+    },
+    "over_token_budget": 4
+   },
+   "qwen4-35b": {
+    "score_full": {
+     "estimate": 73.61,
+     "ci95": [
+      61.79,
+      84.72
+     ]
+    },
+    "score_narrowed": {
+     "estimate": 89.58,
+     "ci95": [
+      80.56,
+      97.22
+     ]
+    },
+    "loss_full": {
+     "estimate": 0.69,
+     "ci95": [
+      0.0,
+      2.08
+     ]
+    },
+    "loss_narrowed": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "over_token_budget": 6
+   },
+   "hy4-flash": {
+    "score_full": {
+     "estimate": 77.78,
+     "ci95": [
+      67.36,
+      87.5
+     ]
+    },
+    "score_narrowed": {
+     "estimate": 80.56,
+     "ci95": [
+      70.83,
+      88.89
+     ]
+    },
+    "loss_full": {
+     "estimate": 39.58,
+     "ci95": [
+      29.17,
+      50.0
+     ]
+    },
+    "loss_narrowed": {
+     "estimate": 37.5,
+     "ci95": [
+      28.47,
+      47.22
+     ]
+    },
+    "over_token_budget": 17
+   }
+  }
+ },
+ "R7_october_link": {
+  "inside": 7,
+  "of": 8,
+  "repeated": false,
+  "checks": [
+   {
+    "model": "gemini-38-flash",
+    "arm": "cap1024",
+    "menu": 8,
+    "october": {
+     "estimate": 98.61,
+     "ci95": [
+      95.83,
+      100.0
+     ]
+    },
+    "new": {
+     "estimate": 95.83,
+     "ci95": [
+      91.67,
+      99.31
+     ]
+    },
+    "inside": true,
+    "difference": {
+     "estimate": -2.78,
+     "ci95": [
+      -6.94,
+      0.69
+     ]
+    }
+   },
+   {
+    "model": "gemini-38-flash",
+    "arm": "cap1024",
+    "menu": 128,
+    "october": {
+     "estimate": 34.72,
+     "ci95": [
+      25.0,
+      45.14
+     ]
+    },
+    "new": {
+     "estimate": 56.25,
+     "ci95": [
+      45.14,
+      67.36
+     ]
+    },
+    "inside": false,
+    "difference": {
+     "estimate": 21.53,
+     "ci95": [
+      12.5,
+      30.56
+     ]
+    }
+   },
+   {
+    "model": "gemini-38-flash",
+    "arm": "cap16384",
+    "menu": 8,
+    "october": {
+     "estimate": 100.0,
+     "ci95": [
+      100.0,
+      100.0
+     ]
+    },
+    "new": {
+     "estimate": 97.92,
+     "ci95": [
+      93.75,
+      100.0
+     ]
+    },
+    "inside": true,
+    "difference": {
+     "estimate": -2.08,
+     "ci95": [
+      -6.25,
+      0.0
+     ]
+    }
+   },
+   {
+    "model": "gemini-38-flash",
+    "arm": "cap16384",
+    "menu": 128,
+    "october": {
+     "estimate": 97.92,
+     "ci95": [
+      93.75,
+      100.0
+     ]
+    },
+    "new": {
+     "estimate": 97.92,
+     "ci95": [
+      93.75,
+      100.0
+     ]
+    },
+    "inside": true,
+    "difference": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   {
+    "model": "gpt-6-luna",
+    "arm": "cap1024",
+    "menu": 8,
+    "october": {
+     "estimate": 90.97,
+     "ci95": [
+      81.93,
+      98.61
+     ]
+    },
+    "new": {
+     "estimate": 93.06,
+     "ci95": [
+      87.5,
+      97.22
+     ]
+    },
+    "inside": true,
+    "difference": {
+     "estimate": 2.08,
+     "ci95": [
+      -2.08,
+      6.94
+     ]
+    }
+   },
+   {
+    "model": "gpt-6-luna",
+    "arm": "cap1024",
+    "menu": 128,
+    "october": {
+     "estimate": 90.28,
+     "ci95": [
+      82.64,
+      96.53
+     ]
+    },
+    "new": {
+     "estimate": 90.97,
+     "ci95": [
+      83.33,
+      97.22
+     ]
+    },
+    "inside": true,
+    "difference": {
+     "estimate": 0.69,
+     "ci95": [
+      -6.94,
+      7.64
+     ]
+    }
+   },
+   {
+    "model": "gpt-6-luna",
+    "arm": "cap16384",
+    "menu": 8,
+    "october": {
+     "estimate": 95.14,
+     "ci95": [
+      90.28,
+      98.61
+     ]
+    },
+    "new": {
+     "estimate": 92.36,
+     "ci95": [
+      84.72,
+      98.61
+     ]
+    },
+    "inside": true,
+    "difference": {
+     "estimate": -2.78,
+     "ci95": [
+      -8.33,
+      0.69
+     ]
+    }
+   },
+   {
+    "model": "gpt-6-luna",
+    "arm": "cap16384",
+    "menu": 128,
+    "october": {
+     "estimate": 93.75,
+     "ci95": [
+      88.89,
+      97.92
+     ]
+    },
+    "new": {
+     "estimate": 89.58,
+     "ci95": [
+      81.94,
+      95.83
+     ]
+    },
+    "inside": true,
+    "difference": {
+     "estimate": -4.17,
+     "ci95": [
+      -11.81,
+      2.78
+     ]
+    }
+   }
+  ]
+ },
+ "october_same_conditions": {
+  "table": [
+   {
+    "model": "claude-haiku-55",
+    "arm": "cap1024",
+    "menu": 8,
+    "episodes": 144,
+    "success": 84.72,
+    "low": 74.31,
+    "high": 93.75,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 7,
+    "mean_output_tokens": 809.3,
+    "tokens_per_success": 23108,
+    "usd": 0
+   },
+   {
+    "model": "claude-haiku-55",
+    "arm": "cap1024",
+    "menu": 128,
+    "episodes": 144,
+    "success": 84.03,
+    "low": 74.31,
+    "high": 92.36,
+    "cut_off": 4.86,
+    "cut_off_october_label": 4.86,
+    "over_token_budget": 5,
+    "mean_output_tokens": 1066.3,
+    "tokens_per_success": 45802,
+    "usd": 0
+   },
+   {
+    "model": "claude-haiku-55",
+    "arm": "cap16384",
+    "menu": 8,
+    "episodes": 144,
+    "success": 89.58,
+    "low": 79.86,
+    "high": 97.22,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 3,
+    "mean_output_tokens": 811.4,
+    "tokens_per_success": 22093,
+    "usd": 0
+   },
+   {
+    "model": "claude-haiku-55",
+    "arm": "cap16384",
+    "menu": 128,
+    "episodes": 144,
+    "success": 91.67,
+    "low": 82.64,
+    "high": 98.61,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 3,
+    "mean_output_tokens": 1107.3,
+    "tokens_per_success": 43103,
+    "usd": 0
+   },
+   {
+    "model": "deepseek-v4-pro-0813",
+    "arm": "cap1024",
+    "menu": 8,
+    "episodes": 144,
+    "success": 92.36,
+    "low": 85.42,
+    "high": 97.92,
+    "cut_off": 2.08,
+    "cut_off_october_label": 2.08,
+    "over_token_budget": 3,
+    "mean_output_tokens": 1031.1,
+    "tokens_per_success": 16291,
+    "usd": 0
+   },
+   {
+    "model": "deepseek-v4-pro-0813",
+    "arm": "cap1024",
+    "menu": 128,
+    "episodes": 144,
+    "success": 61.11,
+    "low": 49.31,
+    "high": 72.22,
+    "cut_off": 33.33,
+    "cut_off_october_label": 33.33,
+    "over_token_budget": 4,
+    "mean_output_tokens": 1175.1,
+    "tokens_per_success": 41359,
+    "usd": 0
+   },
+   {
+    "model": "deepseek-v4-pro-0813",
+    "arm": "cap16384",
+    "menu": 8,
+    "episodes": 144,
+    "success": 90.97,
+    "low": 82.64,
+    "high": 97.92,
+    "cut_off": 0.69,
+    "cut_off_october_label": 0.69,
+    "over_token_budget": 6,
+    "mean_output_tokens": 1250.2,
+    "tokens_per_success": 17000,
+    "usd": 0
+   },
+   {
+    "model": "deepseek-v4-pro-0813",
+    "arm": "cap16384",
+    "menu": 128,
+    "episodes": 144,
+    "success": 91.67,
+    "low": 84.03,
+    "high": 97.92,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 6,
+    "mean_output_tokens": 2639.5,
+    "tokens_per_success": 33686,
+    "usd": 0
+   },
+   {
+    "model": "gemini-38-flash",
+    "arm": "cap1024",
+    "menu": 8,
+    "episodes": 144,
+    "success": 98.61,
+    "low": 95.83,
+    "high": 100.0,
+    "cut_off": 1.39,
+    "cut_off_october_label": 1.39,
+    "over_token_budget": 0,
+    "mean_output_tokens": 1290.7,
+    "tokens_per_success": 16790,
+    "usd": 0
+   },
+   {
+    "model": "gemini-38-flash",
+    "arm": "cap1024",
+    "menu": 128,
+    "episodes": 144,
+    "success": 34.72,
+    "low": 25.0,
+    "high": 45.14,
+    "cut_off": 63.89,
+    "cut_off_october_label": 63.89,
+    "over_token_budget": 0,
+    "mean_output_tokens": 1167.9,
+    "tokens_per_success": 64035,
+    "usd": 0
+   },
+   {
+    "model": "gemini-38-flash",
+    "arm": "cap16384",
+    "menu": 8,
+    "episodes": 144,
+    "success": 100.0,
+    "low": 100.0,
+    "high": 100.0,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 0,
+    "mean_output_tokens": 1306.7,
+    "tokens_per_success": 16704,
+    "usd": 0
+   },
+   {
+    "model": "gemini-38-flash",
+    "arm": "cap16384",
+    "menu": 128,
+    "episodes": 144,
+    "success": 97.92,
+    "low": 93.75,
+    "high": 100.0,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 0,
+    "mean_output_tokens": 3205.1,
+    "tokens_per_success": 33876,
+    "usd": 0
+   },
+   {
+    "model": "glm-53",
+    "arm": "cap1024",
+    "menu": 8,
+    "episodes": 144,
+    "success": 90.28,
+    "low": 81.94,
+    "high": 97.22,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 7,
+    "mean_output_tokens": 835.3,
+    "tokens_per_success": 15118,
+    "usd": 0
+   },
+   {
+    "model": "glm-53",
+    "arm": "cap1024",
+    "menu": 128,
+    "episodes": 144,
+    "success": 27.08,
+    "low": 18.75,
+    "high": 35.42,
+    "cut_off": 68.75,
+    "cut_off_october_label": 68.75,
+    "over_token_budget": 2,
+    "mean_output_tokens": 1066.8,
+    "tokens_per_success": 75321,
+    "usd": 0
+   },
+   {
+    "model": "glm-53",
+    "arm": "cap16384",
+    "menu": 8,
+    "episodes": 144,
+    "success": 90.97,
+    "low": 83.33,
+    "high": 97.22,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 8,
+    "mean_output_tokens": 840.3,
+    "tokens_per_success": 15052,
+    "usd": 0
+   },
+   {
+    "model": "glm-53",
+    "arm": "cap16384",
+    "menu": 128,
+    "episodes": 144,
+    "success": 89.58,
+    "low": 81.94,
+    "high": 95.83,
+    "cut_off": 0.69,
+    "cut_off_october_label": 0.69,
+    "over_token_budget": 7,
+    "mean_output_tokens": 4771.5,
+    "tokens_per_success": 35641,
+    "usd": 0
+   },
+   {
+    "model": "glm-53-flash",
+    "arm": "cap1024",
+    "menu": 8,
+    "episodes": 144,
+    "success": 93.75,
+    "low": 87.5,
+    "high": 98.61,
+    "cut_off": 0.69,
+    "cut_off_october_label": 0.69,
+    "over_token_budget": 2,
+    "mean_output_tokens": 913.0,
+    "tokens_per_success": 14354,
+    "usd": 0
+   },
+   {
+    "model": "glm-53-flash",
+    "arm": "cap1024",
+    "menu": 128,
+    "episodes": 144,
+    "success": 61.81,
+    "low": 52.78,
+    "high": 70.14,
+    "cut_off": 34.03,
+    "cut_off_october_label": 34.03,
+    "over_token_budget": 3,
+    "mean_output_tokens": 1071.5,
+    "tokens_per_success": 38726,
+    "usd": 0
+   },
+   {
+    "model": "glm-53-flash",
+    "arm": "cap16384",
+    "menu": 8,
+    "episodes": 144,
+    "success": 93.75,
+    "low": 86.81,
+    "high": 98.61,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 4,
+    "mean_output_tokens": 938.0,
+    "tokens_per_success": 14718,
+    "usd": 0
+   },
+   {
+    "model": "glm-53-flash",
+    "arm": "cap16384",
+    "menu": 128,
+    "episodes": 144,
+    "success": 91.67,
+    "low": 84.72,
+    "high": 96.53,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 9,
+    "mean_output_tokens": 2271.2,
+    "tokens_per_success": 32110,
+    "usd": 0
+   },
+   {
+    "model": "gpt-6-luna",
+    "arm": "cap1024",
+    "menu": 8,
+    "episodes": 144,
+    "success": 90.97,
+    "low": 81.93,
+    "high": 98.61,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 2,
+    "mean_output_tokens": 390.7,
+    "tokens_per_success": 11956,
+    "usd": 0
+   },
+   {
+    "model": "gpt-6-luna",
+    "arm": "cap1024",
+    "menu": 128,
+    "episodes": 144,
+    "success": 90.28,
+    "low": 82.64,
+    "high": 96.53,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 0,
+    "mean_output_tokens": 463.3,
+    "tokens_per_success": 23044,
+    "usd": 0
+   },
+   {
+    "model": "gpt-6-luna",
+    "arm": "cap16384",
+    "menu": 8,
+    "episodes": 144,
+    "success": 95.14,
+    "low": 90.28,
+    "high": 98.61,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 1,
+    "mean_output_tokens": 395.1,
+    "tokens_per_success": 11548,
+    "usd": 0
+   },
+   {
+    "model": "gpt-6-luna",
+    "arm": "cap16384",
+    "menu": 128,
+    "episodes": 144,
+    "success": 93.75,
+    "low": 88.89,
+    "high": 97.92,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 1,
+    "mean_output_tokens": 452.4,
+    "tokens_per_success": 21936,
+    "usd": 0
+   },
+   {
+    "model": "qwen37-flash",
+    "arm": "cap1024",
+    "menu": 8,
+    "episodes": 144,
+    "success": 90.28,
+    "low": 83.32,
+    "high": 96.53,
+    "cut_off": 2.08,
+    "cut_off_october_label": 2.08,
+    "over_token_budget": 1,
+    "mean_output_tokens": 1358.7,
+    "tokens_per_success": 19220,
+    "usd": 0
+   },
+   {
+    "model": "qwen37-flash",
+    "arm": "cap1024",
+    "menu": 128,
+    "episodes": 144,
+    "success": 41.67,
+    "low": 29.86,
+    "high": 54.17,
+    "cut_off": 50.69,
+    "cut_off_october_label": 50.69,
+    "over_token_budget": 0,
+    "mean_output_tokens": 1158.1,
+    "tokens_per_success": 62833,
+    "usd": 0
+   },
+   {
+    "model": "qwen37-flash",
+    "arm": "cap16384",
+    "menu": 8,
+    "episodes": 144,
+    "success": 92.36,
+    "low": 85.42,
+    "high": 97.22,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 0,
+    "mean_output_tokens": 1359.2,
+    "tokens_per_success": 17992,
+    "usd": 0
+   },
+   {
+    "model": "qwen37-flash",
+    "arm": "cap16384",
+    "menu": 128,
+    "episodes": 144,
+    "success": 89.58,
+    "low": 81.94,
+    "high": 95.83,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 0,
+    "mean_output_tokens": 3100.4,
+    "tokens_per_success": 39498,
+    "usd": 0
+   },
+   {
+    "model": "qwen38-flash",
+    "arm": "cap1024",
+    "menu": 8,
+    "episodes": 144,
+    "success": 77.78,
+    "low": 68.06,
+    "high": 86.81,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 16,
+    "mean_output_tokens": 861.5,
+    "tokens_per_success": 21032,
+    "usd": 0
+   },
+   {
+    "model": "qwen38-flash",
+    "arm": "cap1024",
+    "menu": 128,
+    "episodes": 144,
+    "success": 55.56,
+    "low": 45.83,
+    "high": 65.28,
+    "cut_off": 29.86,
+    "cut_off_october_label": 29.86,
+    "over_token_budget": 8,
+    "mean_output_tokens": 966.9,
+    "tokens_per_success": 51086,
+    "usd": 0
+   },
+   {
+    "model": "qwen38-flash",
+    "arm": "cap16384",
+    "menu": 8,
+    "episodes": 144,
+    "success": 83.33,
+    "low": 73.61,
+    "high": 91.67,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 12,
+    "mean_output_tokens": 875.6,
+    "tokens_per_success": 19454,
+    "usd": 0
+   },
+   {
+    "model": "qwen38-flash",
+    "arm": "cap16384",
+    "menu": 128,
+    "episodes": 144,
+    "success": 79.17,
+    "low": 69.44,
+    "high": 87.5,
+    "cut_off": 0.0,
+    "cut_off_october_label": 0.0,
+    "over_token_budget": 14,
+    "mean_output_tokens": 2117.0,
+    "tokens_per_success": 41934,
+    "usd": 0
+   }
+  ],
+  "rankings_1024_16384_128_tools": {
+   "caps": [
+    "cap1024",
+    "cap16384"
+   ],
+   "menu": 128,
+   "left_out": [],
+   "pairs": 28,
+   "reversed": [
+    {
+     "pair": [
+      "claude-haiku-55",
+      "gemini-38-flash"
+     ],
+     "cap1024": {
+      "estimate": 49.31,
+      "ci95": [
+       35.42,
+       61.81
+      ]
+     },
+     "cap16384": {
+      "estimate": -6.25,
+      "ci95": [
+       -13.19,
+       -1.39
+      ]
+     }
+    },
+    {
+     "pair": [
+      "deepseek-v4-pro-0813",
+      "gemini-38-flash"
+     ],
+     "cap1024": {
+      "estimate": 26.39,
+      "ci95": [
+       11.11,
+       40.97
+      ]
+     },
+     "cap16384": {
+      "estimate": -6.25,
+      "ci95": [
+       -11.11,
+       -2.08
+      ]
+     }
+    },
+    {
+     "pair": [
+      "gemini-38-flash",
+      "glm-53-flash"
+     ],
+     "cap1024": {
+      "estimate": -27.08,
+      "ci95": [
+       -40.28,
+       -13.89
+      ]
+     },
+     "cap16384": {
+      "estimate": 6.25,
+      "ci95": [
+       2.78,
+       9.72
+      ]
+     }
+    },
+    {
+     "pair": [
+      "gemini-38-flash",
+      "gpt-6-luna"
+     ],
+     "cap1024": {
+      "estimate": -55.56,
+      "ci95": [
+       -67.36,
+       -42.36
+      ]
+     },
+     "cap16384": {
+      "estimate": 4.17,
+      "ci95": [
+       0.69,
+       8.33
+      ]
+     }
+    },
+    {
+     "pair": [
+      "gemini-38-flash",
+      "qwen38-flash"
+     ],
+     "cap1024": {
+      "estimate": -20.83,
+      "ci95": [
+       -34.72,
+       -6.94
+      ]
+     },
+     "cap16384": {
+      "estimate": 18.75,
+      "ci95": [
+       10.42,
+       27.78
+      ]
+     }
+    },
+    {
+     "pair": [
+      "glm-53",
+      "qwen38-flash"
+     ],
+     "cap1024": {
+      "estimate": -28.47,
+      "ci95": [
+       -38.19,
+       -18.75
+      ]
+     },
+     "cap16384": {
+      "estimate": 10.42,
+      "ci95": [
+       2.78,
+       18.06
+      ]
+     }
+    }
+   ],
+   "order_changed_pairs": 8,
+   "model_in_every_reversal": [],
+   "order": {
+    "cap1024": [
+     "gpt-6-luna",
+     "claude-haiku-55",
+     "glm-53-flash",
+     "deepseek-v4-pro-0813",
+     "qwen38-flash",
+     "qwen37-flash",
+     "gemini-38-flash",
+     "glm-53"
+    ],
+    "cap16384": [
+     "gemini-38-flash",
+     "gpt-6-luna",
+     "claude-haiku-55",
+     "deepseek-v4-pro-0813",
+     "glm-53-flash",
+     "glm-53",
+     "qwen37-flash",
+     "qwen38-flash"
+    ]
+   },
+   "holds": true
+  }
+ },
+ "table": [
+  {
+   "model": "deepseek-v41-flash-1214",
+   "arm": "cap1024",
+   "menu": 8,
+   "episodes": 144,
+   "success": 79.17,
+   "low": 68.06,
+   "high": 89.58,
+   "cut_off": 0.69,
+   "cut_off_october_label": 0.69,
+   "over_token_budget": 25,
+   "mean_output_tokens": 640.0,
+   "tokens_per_success": 18272,
+   "usd": 0.0567
+  },
+  {
+   "model": "deepseek-v41-flash-1214",
+   "arm": "cap1024",
+   "menu": 128,
+   "episodes": 144,
+   "success": 76.39,
+   "low": 65.28,
+   "high": 86.11,
+   "cut_off": 10.42,
+   "cut_off_october_label": 9.03,
+   "over_token_budget": 15,
+   "mean_output_tokens": 878.5,
+   "tokens_per_success": 36136,
+   "usd": 0.0785
+  },
+  {
+   "model": "deepseek-v41-flash-1214",
+   "arm": "cap16384",
+   "menu": 8,
+   "episodes": 144,
+   "success": 79.86,
+   "low": 68.75,
+   "high": 89.58,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 24,
+   "mean_output_tokens": 631.1,
+   "tokens_per_success": 18124,
+   "usd": 0.0558
+  },
+  {
+   "model": "deepseek-v41-flash-1214",
+   "arm": "cap16384",
+   "menu": 128,
+   "episodes": 144,
+   "success": 81.25,
+   "low": 69.44,
+   "high": 91.67,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 22,
+   "mean_output_tokens": 1106.8,
+   "tokens_per_success": 35775,
+   "usd": 0.0879
+  },
+  {
+   "model": "deepseek-v41-flash-1214",
+   "arm": "cap4096",
+   "menu": 8,
+   "episodes": 144,
+   "success": 80.56,
+   "low": 70.14,
+   "high": 90.28,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 25,
+   "mean_output_tokens": 645.9,
+   "tokens_per_success": 18074,
+   "usd": 0.0515
+  },
+  {
+   "model": "deepseek-v41-flash-1214",
+   "arm": "cap4096",
+   "menu": 128,
+   "episodes": 144,
+   "success": 80.56,
+   "low": 68.75,
+   "high": 90.97,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 24,
+   "mean_output_tokens": 1023.0,
+   "tokens_per_success": 35805,
+   "usd": 0.0886
+  },
+  {
+   "model": "deepseek-v41-flash-1214",
+   "arm": "full16384",
+   "menu": 128,
+   "episodes": 144,
+   "success": 75.69,
+   "low": 63.19,
+   "high": 86.81,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 23,
+   "mean_output_tokens": 1348.4,
+   "tokens_per_success": 106193,
+   "usd": 0.1406
+  },
+  {
+   "model": "deepseek-v41-flash-1214",
+   "arm": "off1024",
+   "menu": 8,
+   "episodes": 144,
+   "success": 87.5,
+   "low": 76.39,
+   "high": 96.53,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 6,
+   "mean_output_tokens": 417.6,
+   "tokens_per_success": 16112,
+   "usd": 0.0506
+  },
+  {
+   "model": "deepseek-v41-flash-1214",
+   "arm": "off1024",
+   "menu": 128,
+   "episodes": 144,
+   "success": 90.28,
+   "low": 81.94,
+   "high": 97.22,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 8,
+   "mean_output_tokens": 415.1,
+   "tokens_per_success": 31347,
+   "usd": 0.0994
+  },
+  {
+   "model": "gemini-38-flash",
+   "arm": "cap1024",
+   "menu": 8,
+   "episodes": 144,
+   "success": 95.83,
+   "low": 91.67,
+   "high": 99.31,
+   "cut_off": 2.78,
+   "cut_off_october_label": 2.78,
+   "over_token_budget": 0,
+   "mean_output_tokens": 1329.7,
+   "tokens_per_success": 17347,
+   "usd": 1.9561
+  },
+  {
+   "model": "gemini-38-flash",
+   "arm": "cap1024",
+   "menu": 128,
+   "episodes": 144,
+   "success": 56.25,
+   "low": 45.14,
+   "high": 67.36,
+   "cut_off": 43.75,
+   "cut_off_october_label": 43.75,
+   "over_token_budget": 0,
+   "mean_output_tokens": 1296.6,
+   "tokens_per_success": 45523,
+   "usd": 2.004
+  },
+  {
+   "model": "gemini-38-flash",
+   "arm": "cap16384",
+   "menu": 8,
+   "episodes": 144,
+   "success": 97.92,
+   "low": 93.75,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 1338.5,
+   "tokens_per_success": 17106,
+   "usd": 1.9684
+  },
+  {
+   "model": "gemini-38-flash",
+   "arm": "cap16384",
+   "menu": 128,
+   "episodes": 144,
+   "success": 97.92,
+   "low": 93.75,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 2480.1,
+   "tokens_per_success": 33128,
+   "usd": 3.1696
+  },
+  {
+   "model": "gemini-38-flash",
+   "arm": "cap4096",
+   "menu": 8,
+   "episodes": 144,
+   "success": 98.61,
+   "low": 95.83,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 1369.7,
+   "tokens_per_success": 17111,
+   "usd": 1.9982
+  },
+  {
+   "model": "gemini-38-flash",
+   "arm": "cap4096",
+   "menu": 128,
+   "episodes": 144,
+   "success": 98.61,
+   "low": 95.83,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 2092.7,
+   "tokens_per_success": 32637,
+   "usd": 2.9924
+  },
+  {
+   "model": "gemini-helium",
+   "arm": "cap1024",
+   "menu": 8,
+   "episodes": 72,
+   "success": 97.22,
+   "low": 91.67,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 1238.1,
+   "tokens_per_success": 16466,
+   "usd": 0.9105
+  },
+  {
+   "model": "gemini-helium",
+   "arm": "cap1024",
+   "menu": 128,
+   "episodes": 72,
+   "success": 77.78,
+   "low": 65.28,
+   "high": 88.89,
+   "cut_off": 19.44,
+   "cut_off_october_label": 19.44,
+   "over_token_budget": 0,
+   "mean_output_tokens": 1213.8,
+   "tokens_per_success": 36521,
+   "usd": 1.2681
+  },
+  {
+   "model": "gemini-helium",
+   "arm": "cap16384",
+   "menu": 8,
+   "episodes": 72,
+   "success": 97.22,
+   "low": 91.67,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 1228.6,
+   "tokens_per_success": 16459,
+   "usd": 0.9097
+  },
+  {
+   "model": "gemini-helium",
+   "arm": "cap16384",
+   "menu": 128,
+   "episodes": 72,
+   "success": 97.22,
+   "low": 91.67,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 1967.1,
+   "tokens_per_success": 32816,
+   "usd": 1.5996
+  },
+  {
+   "model": "gemini-helium",
+   "arm": "cap4096",
+   "menu": 8,
+   "episodes": 72,
+   "success": 97.22,
+   "low": 91.67,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 1234.5,
+   "tokens_per_success": 16461,
+   "usd": 0.9061
+  },
+  {
+   "model": "gemini-helium",
+   "arm": "cap4096",
+   "menu": 128,
+   "episodes": 72,
+   "success": 88.89,
+   "low": 79.17,
+   "high": 97.22,
+   "cut_off": 8.33,
+   "cut_off_october_label": 8.33,
+   "over_token_budget": 0,
+   "mean_output_tokens": 1582.8,
+   "tokens_per_success": 34080,
+   "usd": 1.3794
+  },
+  {
+   "model": "gpt-6-luna",
+   "arm": "cap1024",
+   "menu": 8,
+   "episodes": 144,
+   "success": 93.06,
+   "low": 87.5,
+   "high": 97.22,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 2,
+   "mean_output_tokens": 395.3,
+   "tokens_per_success": 11975,
+   "usd": 0.0607
+  },
+  {
+   "model": "gpt-6-luna",
+   "arm": "cap1024",
+   "menu": 128,
+   "episodes": 144,
+   "success": 90.97,
+   "low": 83.33,
+   "high": 97.22,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 4,
+   "mean_output_tokens": 464.9,
+   "tokens_per_success": 22790,
+   "usd": 0.1051
+  },
+  {
+   "model": "gpt-6-luna",
+   "arm": "cap16384",
+   "menu": 8,
+   "episodes": 144,
+   "success": 92.36,
+   "low": 84.72,
+   "high": 98.61,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 1,
+   "mean_output_tokens": 388.8,
+   "tokens_per_success": 11920,
+   "usd": 0.0617
+  },
+  {
+   "model": "gpt-6-luna",
+   "arm": "cap16384",
+   "menu": 128,
+   "episodes": 144,
+   "success": 89.58,
+   "low": 81.94,
+   "high": 95.83,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 4,
+   "mean_output_tokens": 466.7,
+   "tokens_per_success": 23124,
+   "usd": 0.0996
+  },
+  {
+   "model": "gpt-6-luna",
+   "arm": "cap4096",
+   "menu": 8,
+   "episodes": 144,
+   "success": 92.36,
+   "low": 83.33,
+   "high": 99.31,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 1,
+   "mean_output_tokens": 391.2,
+   "tokens_per_success": 11977,
+   "usd": 0.0619
+  },
+  {
+   "model": "gpt-6-luna",
+   "arm": "cap4096",
+   "menu": 128,
+   "episodes": 144,
+   "success": 92.36,
+   "low": 84.7,
+   "high": 98.61,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 458.6,
+   "tokens_per_success": 22456,
+   "usd": 0.0993
+  },
+  {
+   "model": "gpt-61-terra",
+   "arm": "cap1024",
+   "menu": 8,
+   "episodes": 72,
+   "success": 98.61,
+   "low": 95.83,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 329.6,
+   "tokens_per_success": 11619,
+   "usd": 0.171
+  },
+  {
+   "model": "gpt-61-terra",
+   "arm": "cap1024",
+   "menu": 128,
+   "episodes": 72,
+   "success": 98.61,
+   "low": 95.83,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 329.2,
+   "tokens_per_success": 21439,
+   "usd": 0.2478
+  },
+  {
+   "model": "gpt-61-terra",
+   "arm": "cap16384",
+   "menu": 8,
+   "episodes": 72,
+   "success": 98.61,
+   "low": 95.83,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 324.6,
+   "tokens_per_success": 11438,
+   "usd": 0.1707
+  },
+  {
+   "model": "gpt-61-terra",
+   "arm": "cap16384",
+   "menu": 128,
+   "episodes": 72,
+   "success": 98.61,
+   "low": 95.83,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 332.6,
+   "tokens_per_success": 21443,
+   "usd": 0.2379
+  },
+  {
+   "model": "gpt-61-terra",
+   "arm": "cap4096",
+   "menu": 8,
+   "episodes": 72,
+   "success": 98.61,
+   "low": 95.83,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 329.7,
+   "tokens_per_success": 11600,
+   "usd": 0.1799
+  },
+  {
+   "model": "gpt-61-terra",
+   "arm": "cap4096",
+   "menu": 128,
+   "episodes": 72,
+   "success": 95.83,
+   "low": 90.28,
+   "high": 100.0,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 337.1,
+   "tokens_per_success": 22026,
+   "usd": 0.238
+  },
+  {
+   "model": "hy4-flash",
+   "arm": "cap1024",
+   "menu": 8,
+   "episodes": 144,
+   "success": 82.64,
+   "low": 71.53,
+   "high": 92.36,
+   "cut_off": 4.17,
+   "cut_off_october_label": 3.47,
+   "over_token_budget": 14,
+   "mean_output_tokens": 694.8,
+   "tokens_per_success": 16010,
+   "usd": 0.0603
+  },
+  {
+   "model": "hy4-flash",
+   "arm": "cap1024",
+   "menu": 128,
+   "episodes": 144,
+   "success": 42.36,
+   "low": 31.25,
+   "high": 53.47,
+   "cut_off": 50.69,
+   "cut_off_october_label": 47.92,
+   "over_token_budget": 10,
+   "mean_output_tokens": 1006.6,
+   "tokens_per_success": 52220,
+   "usd": 0.0931
+  },
+  {
+   "model": "hy4-flash",
+   "arm": "cap16384",
+   "menu": 8,
+   "episodes": 144,
+   "success": 86.81,
+   "low": 77.78,
+   "high": 94.44,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 15,
+   "mean_output_tokens": 698.8,
+   "tokens_per_success": 15407,
+   "usd": 0.0623
+  },
+  {
+   "model": "hy4-flash",
+   "arm": "cap16384",
+   "menu": 128,
+   "episodes": 144,
+   "success": 80.56,
+   "low": 70.83,
+   "high": 88.89,
+   "cut_off": 2.78,
+   "cut_off_october_label": 2.78,
+   "over_token_budget": 17,
+   "mean_output_tokens": 2192.2,
+   "tokens_per_success": 34945,
+   "usd": 0.1428
+  },
+  {
+   "model": "hy4-flash",
+   "arm": "cap4096",
+   "menu": 8,
+   "episodes": 144,
+   "success": 86.11,
+   "low": 77.08,
+   "high": 93.75,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 13,
+   "mean_output_tokens": 716.5,
+   "tokens_per_success": 15535,
+   "usd": 0.0601
+  },
+  {
+   "model": "hy4-flash",
+   "arm": "cap4096",
+   "menu": 128,
+   "episodes": 144,
+   "success": 79.86,
+   "low": 70.14,
+   "high": 88.89,
+   "cut_off": 6.25,
+   "cut_off_october_label": 6.25,
+   "over_token_budget": 13,
+   "mean_output_tokens": 1692.0,
+   "tokens_per_success": 33840,
+   "usd": 0.1306
+  },
+  {
+   "model": "hy4-flash",
+   "arm": "full16384",
+   "menu": 128,
+   "episodes": 144,
+   "success": 77.78,
+   "low": 67.36,
+   "high": 87.5,
+   "cut_off": 1.39,
+   "cut_off_october_label": 1.39,
+   "over_token_budget": 17,
+   "mean_output_tokens": 2423.8,
+   "tokens_per_success": 100661,
+   "usd": 0.1848
+  },
+  {
+   "model": "hy4-flash",
+   "arm": "off1024",
+   "menu": 8,
+   "episodes": 144,
+   "success": 88.19,
+   "low": 77.08,
+   "high": 97.22,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 2,
+   "mean_output_tokens": 257.0,
+   "tokens_per_success": 14801,
+   "usd": 0.0563
+  },
+  {
+   "model": "hy4-flash",
+   "arm": "off1024",
+   "menu": 128,
+   "episodes": 144,
+   "success": 88.19,
+   "low": 77.08,
+   "high": 97.22,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 2,
+   "mean_output_tokens": 252.0,
+   "tokens_per_success": 30680,
+   "usd": 0.116
+  },
+  {
+   "model": "minimax-m31-flash",
+   "arm": "cap1024",
+   "menu": 8,
+   "episodes": 144,
+   "success": 27.78,
+   "low": 19.44,
+   "high": 36.11,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 99,
+   "mean_output_tokens": 628.0,
+   "tokens_per_success": 51861,
+   "usd": 0.119
+  },
+  {
+   "model": "minimax-m31-flash",
+   "arm": "cap1024",
+   "menu": 128,
+   "episodes": 144,
+   "success": 26.39,
+   "low": 18.06,
+   "high": 34.72,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 102,
+   "mean_output_tokens": 630.4,
+   "tokens_per_success": 108965,
+   "usd": 0.1774
+  },
+  {
+   "model": "minimax-m31-flash",
+   "arm": "cap16384",
+   "menu": 8,
+   "episodes": 144,
+   "success": 26.39,
+   "low": 18.75,
+   "high": 34.03,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 100,
+   "mean_output_tokens": 629.7,
+   "tokens_per_success": 53900,
+   "usd": 0.1159
+  },
+  {
+   "model": "minimax-m31-flash",
+   "arm": "cap16384",
+   "menu": 128,
+   "episodes": 144,
+   "success": 29.17,
+   "low": 20.83,
+   "high": 37.5,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 99,
+   "mean_output_tokens": 618.9,
+   "tokens_per_success": 98330,
+   "usd": 0.1929
+  },
+  {
+   "model": "minimax-m31-flash",
+   "arm": "cap4096",
+   "menu": 8,
+   "episodes": 144,
+   "success": 27.08,
+   "low": 19.44,
+   "high": 34.72,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 97,
+   "mean_output_tokens": 621.0,
+   "tokens_per_success": 52074,
+   "usd": 0.1117
+  },
+  {
+   "model": "minimax-m31-flash",
+   "arm": "cap4096",
+   "menu": 128,
+   "episodes": 144,
+   "success": 27.78,
+   "low": 19.44,
+   "high": 36.81,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 98,
+   "mean_output_tokens": 608.9,
+   "tokens_per_success": 102533,
+   "usd": 0.1736
+  },
+  {
+   "model": "mistral-5-flash",
+   "arm": "cap1024",
+   "menu": 8,
+   "episodes": 144,
+   "success": 82.64,
+   "low": 74.31,
+   "high": 90.28,
+   "cut_off": 1.39,
+   "cut_off_october_label": 1.39,
+   "over_token_budget": 14,
+   "mean_output_tokens": 559.8,
+   "tokens_per_success": 15385,
+   "usd": 0.1248
+  },
+  {
+   "model": "mistral-5-flash",
+   "arm": "cap1024",
+   "menu": 128,
+   "episodes": 144,
+   "success": 81.94,
+   "low": 70.83,
+   "high": 90.97,
+   "cut_off": 0.69,
+   "cut_off_october_label": 0.69,
+   "over_token_budget": 12,
+   "mean_output_tokens": 593.3,
+   "tokens_per_success": 33983,
+   "usd": 0.1833
+  },
+  {
+   "model": "mistral-5-flash",
+   "arm": "cap16384",
+   "menu": 8,
+   "episodes": 144,
+   "success": 84.72,
+   "low": 74.31,
+   "high": 93.75,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 11,
+   "mean_output_tokens": 545.5,
+   "tokens_per_success": 14988,
+   "usd": 0.1238
+  },
+  {
+   "model": "mistral-5-flash",
+   "arm": "cap16384",
+   "menu": 128,
+   "episodes": 144,
+   "success": 81.94,
+   "low": 70.83,
+   "high": 91.67,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 12,
+   "mean_output_tokens": 611.0,
+   "tokens_per_success": 33995,
+   "usd": 0.1846
+  },
+  {
+   "model": "mistral-5-flash",
+   "arm": "cap4096",
+   "menu": 8,
+   "episodes": 144,
+   "success": 81.25,
+   "low": 71.53,
+   "high": 89.58,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 16,
+   "mean_output_tokens": 526.7,
+   "tokens_per_success": 15563,
+   "usd": 0.1205
+  },
+  {
+   "model": "mistral-5-flash",
+   "arm": "cap4096",
+   "menu": 128,
+   "episodes": 144,
+   "success": 85.42,
+   "low": 76.39,
+   "high": 93.06,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 10,
+   "mean_output_tokens": 604.8,
+   "tokens_per_success": 32590,
+   "usd": 0.1738
+  },
+  {
+   "model": "mistral-5-flash",
+   "arm": "full16384",
+   "menu": 128,
+   "episodes": 144,
+   "success": 90.97,
+   "low": 83.33,
+   "high": 97.22,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 4,
+   "mean_output_tokens": 720.1,
+   "tokens_per_success": 93681,
+   "usd": 0.3205
+  },
+  {
+   "model": "muse-ember-11",
+   "arm": "cap1024",
+   "menu": 8,
+   "episodes": 144,
+   "success": 86.81,
+   "low": 79.17,
+   "high": 93.75,
+   "cut_off": 13.89,
+   "cut_off_october_label": 4.86,
+   "over_token_budget": 8,
+   "mean_output_tokens": 1896.4,
+   "tokens_per_success": 18758,
+   "usd": 0.132
+  },
+  {
+   "model": "muse-ember-11",
+   "arm": "cap1024",
+   "menu": 128,
+   "episodes": 144,
+   "success": 5.56,
+   "low": 1.39,
+   "high": 11.11,
+   "cut_off": 94.44,
+   "cut_off_october_label": 94.44,
+   "over_token_budget": 0,
+   "mean_output_tokens": 1090.6,
+   "tokens_per_success": 312228,
+   "usd": 0.0777
+  },
+  {
+   "model": "muse-ember-11",
+   "arm": "cap16384",
+   "menu": 8,
+   "episodes": 144,
+   "success": 95.14,
+   "low": 90.28,
+   "high": 98.61,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 5,
+   "mean_output_tokens": 1938.3,
+   "tokens_per_success": 17655,
+   "usd": 0.1333
+  },
+  {
+   "model": "muse-ember-11",
+   "arm": "cap16384",
+   "menu": 128,
+   "episodes": 144,
+   "success": 95.83,
+   "low": 91.67,
+   "high": 99.31,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 6,
+   "mean_output_tokens": 4976.1,
+   "tokens_per_success": 35725,
+   "usd": 0.3134
+  },
+  {
+   "model": "muse-ember-11",
+   "arm": "cap4096",
+   "menu": 8,
+   "episodes": 144,
+   "success": 95.14,
+   "low": 89.58,
+   "high": 99.31,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 4,
+   "mean_output_tokens": 1931.9,
+   "tokens_per_success": 17775,
+   "usd": 0.1331
+  },
+  {
+   "model": "muse-ember-11",
+   "arm": "cap4096",
+   "menu": 128,
+   "episodes": 144,
+   "success": 47.92,
+   "low": 34.72,
+   "high": 61.11,
+   "cut_off": 49.31,
+   "cut_off_october_label": 44.44,
+   "over_token_budget": 5,
+   "mean_output_tokens": 4236.1,
+   "tokens_per_success": 56370,
+   "usd": 0.2523
+  },
+  {
+   "model": "nemotron-35-super",
+   "arm": "cap1024",
+   "menu": 8,
+   "episodes": 144,
+   "success": 88.19,
+   "low": 79.86,
+   "high": 95.14,
+   "cut_off": 4.86,
+   "cut_off_october_label": 4.17,
+   "over_token_budget": 1,
+   "mean_output_tokens": 1424.9,
+   "tokens_per_success": 19648,
+   "usd": 0.2887
+  },
+  {
+   "model": "nemotron-35-super",
+   "arm": "cap1024",
+   "menu": 128,
+   "episodes": 144,
+   "success": 71.53,
+   "low": 60.42,
+   "high": 81.94,
+   "cut_off": 22.22,
+   "cut_off_october_label": 21.53,
+   "over_token_budget": 0,
+   "mean_output_tokens": 1334.8,
+   "tokens_per_success": 45104,
+   "usd": 0.4596
+  },
+  {
+   "model": "nemotron-35-super",
+   "arm": "cap16384",
+   "menu": 8,
+   "episodes": 144,
+   "success": 93.06,
+   "low": 85.42,
+   "high": 98.61,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 3,
+   "mean_output_tokens": 1457.1,
+   "tokens_per_success": 18873,
+   "usd": 0.2927
+  },
+  {
+   "model": "nemotron-35-super",
+   "arm": "cap16384",
+   "menu": 128,
+   "episodes": 144,
+   "success": 88.89,
+   "low": 79.86,
+   "high": 96.53,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 5,
+   "mean_output_tokens": 2515.6,
+   "tokens_per_success": 40711,
+   "usd": 0.561
+  },
+  {
+   "model": "nemotron-35-super",
+   "arm": "cap4096",
+   "menu": 8,
+   "episodes": 144,
+   "success": 91.67,
+   "low": 84.03,
+   "high": 97.92,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 5,
+   "mean_output_tokens": 1440.1,
+   "tokens_per_success": 19199,
+   "usd": 0.293
+  },
+  {
+   "model": "nemotron-35-super",
+   "arm": "cap4096",
+   "menu": 128,
+   "episodes": 144,
+   "success": 79.17,
+   "low": 67.36,
+   "high": 88.89,
+   "cut_off": 14.58,
+   "cut_off_october_label": 13.89,
+   "over_token_budget": 3,
+   "mean_output_tokens": 1977.5,
+   "tokens_per_success": 42425,
+   "usd": 0.5023
+  },
+  {
+   "model": "nemotron-35-super",
+   "arm": "off1024",
+   "menu": 8,
+   "episodes": 144,
+   "success": 68.06,
+   "low": 54.17,
+   "high": 81.25,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 30,
+   "mean_output_tokens": 403.4,
+   "tokens_per_success": 24372,
+   "usd": 0.2355
+  },
+  {
+   "model": "nemotron-35-super",
+   "arm": "off1024",
+   "menu": 128,
+   "episodes": 144,
+   "success": 63.19,
+   "low": 48.61,
+   "high": 77.78,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 33,
+   "mean_output_tokens": 399.5,
+   "tokens_per_success": 53407,
+   "usd": 0.4442
+  },
+  {
+   "model": "qwen4-35b",
+   "arm": "cap1024",
+   "menu": 8,
+   "episodes": 144,
+   "success": 87.5,
+   "low": 77.08,
+   "high": 96.53,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 502.8,
+   "tokens_per_success": 16859,
+   "usd": 0.0545
+  },
+  {
+   "model": "qwen4-35b",
+   "arm": "cap1024",
+   "menu": 128,
+   "episodes": 144,
+   "success": 88.19,
+   "low": 79.17,
+   "high": 95.14,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 5,
+   "mean_output_tokens": 648.9,
+   "tokens_per_success": 35890,
+   "usd": 0.0924
+  },
+  {
+   "model": "qwen4-35b",
+   "arm": "cap16384",
+   "menu": 8,
+   "episodes": 144,
+   "success": 88.89,
+   "low": 78.47,
+   "high": 97.22,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 0,
+   "mean_output_tokens": 521.4,
+   "tokens_per_success": 16825,
+   "usd": 0.0545
+  },
+  {
+   "model": "qwen4-35b",
+   "arm": "cap16384",
+   "menu": 128,
+   "episodes": 144,
+   "success": 89.58,
+   "low": 80.56,
+   "high": 97.22,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 1,
+   "mean_output_tokens": 678.1,
+   "tokens_per_success": 35753,
+   "usd": 0.0985
+  },
+  {
+   "model": "qwen4-35b",
+   "arm": "cap4096",
+   "menu": 8,
+   "episodes": 144,
+   "success": 88.89,
+   "low": 78.47,
+   "high": 97.22,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 1,
+   "mean_output_tokens": 508.5,
+   "tokens_per_success": 16732,
+   "usd": 0.0577
+  },
+  {
+   "model": "qwen4-35b",
+   "arm": "cap4096",
+   "menu": 128,
+   "episodes": 144,
+   "success": 88.19,
+   "low": 78.47,
+   "high": 96.53,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 1,
+   "mean_output_tokens": 661.3,
+   "tokens_per_success": 35953,
+   "usd": 0.1011
+  },
+  {
+   "model": "qwen4-35b",
+   "arm": "full16384",
+   "menu": 128,
+   "episodes": 144,
+   "success": 73.61,
+   "low": 61.79,
+   "high": 84.72,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 6,
+   "mean_output_tokens": 795.7,
+   "tokens_per_success": 120655,
+   "usd": 0.2307
+  },
+  {
+   "model": "qwen4-35b",
+   "arm": "off1024",
+   "menu": 8,
+   "episodes": 144,
+   "success": 71.53,
+   "low": 58.33,
+   "high": 83.33,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 15,
+   "mean_output_tokens": 400.0,
+   "tokens_per_success": 20011,
+   "usd": 0.0645
+  },
+  {
+   "model": "qwen4-35b",
+   "arm": "off1024",
+   "menu": 128,
+   "episodes": 144,
+   "success": 81.94,
+   "low": 70.83,
+   "high": 91.67,
+   "cut_off": 0.0,
+   "cut_off_october_label": 0.0,
+   "over_token_budget": 5,
+   "mean_output_tokens": 435.0,
+   "tokens_per_success": 39405,
+   "usd": 0.142
+  }
+ ],
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 20261223,
+  "unit": "task family"
+ }
+}
